@@ -1,12 +1,12 @@
 {
- "generated_at": 1796568148.7385015,
+ "generated_at": 1796568398.702217,
  "assets": {
   "gold": {
    "label": "GOLD",
    "dec": 2,
    "spot": 3795.149902,
    "spot_source": "gold-api.com spot",
-   "spot_age": 9.328233003616333,
+   "spot_age": 19.166695833206177,
    "closed": true,
    "note": "MARKET CLOSED \u2014 Kalshi lists the 15-minute gold contracts only while that market trades (quiet from Friday afternoon to Sunday evening ET)."
   },
@@ -15,7 +15,7 @@
    "dec": 3,
    "spot": 46.3535,
    "spot_source": "gold-api.com spot",
-   "spot_age": 9.555762767791748,
+   "spot_age": 19.47115445137024,
    "closed": true,
    "note": "MARKET CLOSED \u2014 Kalshi lists the 15-minute silver contracts only while that market trades (quiet from Friday afternoon to Sunday evening ET)."
   },
@@ -24,48 +24,48 @@
    "dec": 2,
    "spot": 83.07,
    "spot_source": "CNBC @CL.1",
-   "spot_age": 139347.89867281914,
+   "spot_age": 139597.5906469822,
    "closed": true,
    "note": "MARKET CLOSED \u2014 Kalshi lists the 15-minute oil contracts only while that market trades (quiet from Friday afternoon to Sunday evening ET)."
   },
   "btc": {
    "label": "BTC",
    "dec": 2,
-   "spot": 46255.985,
+   "spot": 46150.225,
    "spot_source": "Coinbase spot",
-   "spot_age": 1.8596649169921875e-05,
+   "spot_age": 1.8358230590820312e-05,
    "closed": false,
-   "tier": "strong",
-   "tier_label": "STRONG",
+   "tier": "coin_flip",
+   "tier_label": "COIN FLIP",
    "asset": "btc",
-   "ticker": "KXBTC15M-26DEC060945-45",
-   "target": 45887.71,
-   "gap": 368.27500000000146,
-   "gap_pct": 0.7961672419255615,
-   "sigma": 135.34454149810787,
-   "band": 183.12655612109475,
+   "ticker": "KXBTC15M-26DEC061000-00",
+   "target": 46266.3,
+   "gap": -116.07500000000437,
+   "gap_pct": -0.2515155668255233,
+   "sigma": 125.05696816340206,
+   "band": 388.70605980143137,
    "nbars": 15,
-   "yes_bid": 0.998,
-   "yes_ask": 0.999,
-   "no_bid": 0.001,
-   "no_ask": 0.002,
-   "spread": 0.0010000000000000009,
-   "no_bid_eff": 0.001,
-   "no_ask_eff": 0.002,
-   "price_label": "UP \u2014 YES costs 100\u00a2",
-   "price_yes": "YES 100\u00a2 / 100\u00a2",
-   "price_no": "NO 0\u00a2 / 0\u00a2",
-   "open_interest": 1054460.03,
-   "mins_left": 2.533864076932271,
-   "call": "UP",
+   "yes_bid": 0.32,
+   "yes_ask": 0.33,
+   "no_bid": 0.67,
+   "no_ask": 0.68,
+   "spread": 0.010000000000000009,
+   "no_bid_eff": 0.67,
+   "no_ask_eff": 0.68,
+   "price_label": "DOWN \u2014 NO costs 68\u00a2",
+   "price_yes": "YES 32\u00a2 / 33\u00a2",
+   "price_no": "NO 67\u00a2 / 68\u00a2",
+   "open_interest": 149178.3,
+   "mins_left": 13.371772519747417,
+   "call": "DOWN",
    "weak": false,
-   "conviction": "strong",
-   "reason": "CALL UP \u2014 STRONG \u2014 driven by gap $368.28 = 2.7x per-minute vol and 201% of the 3-min noise band; price action 3\u20130 UP (agrees with the gap); RSI 64 (hot). Downgraded from a clean read by: an unfilled bullish AND bearish gap are both open (chop). PRICED OUT \u2014 costs 100\u00a2 to win 0\u00a2; edge -4.2 pts (96% us vs 100% market). Call stands; don't buy it here. FLIP COMING \u2014 4,288-lot NO print (150x median), NO takers 22,653 vs 6,405.",
+   "conviction": "coin_flip",
+   "reason": "CALL DOWN \u2014 COIN FLIP \u2014 driven by gap $116.08 = 0.9x per-minute vol and 30% of the 13-min noise band; price action 1\u20132 DOWN (agrees with the gap); RSI 56 (neutral). COIN FLIP \u2014 the gap is INSIDE the noise band ($116.08 vs a $388.71 band over the 13 min still to run). This is a direction because a call is made every round, not because the read is good. Near 50/50 \u2014 size it that way or skip it. PRICED OUT \u2014 costs 68\u00a2 to win 32\u00a2; edge -7.5 pts (60% us vs 68% market). Call stands; don't buy it here. FLIP COMING \u2014 635-lot YES print (51x median), YES takers 6,662 vs 2,501.",
    "signals": [
     {
      "name": "FVG",
      "lean": "up",
-     "text": "bullish, 46,249.32\u201346,255.99, unfilled, price inside it \u2014 leans UP if it holds"
+     "text": "bearish, 46,207.85\u201346,242.14, unfilled, price below it \u2014 magnet pulls UP"
     },
     {
      "name": "Sweep",
@@ -73,59 +73,43 @@
      "text": "no liquidity sweep in the last 15 min"
     },
     {
-     "name": "Exhaustion",
-     "lean": "up",
-     "text": "1 bars down, ranges contracting \u2014 exhaustion leans UP"
+     "name": "Trend",
+     "lean": "down",
+     "text": "2 bars down, still extending"
     },
     {
      "name": "Momentum",
-     "lean": "up",
-     "text": "+30.73 over 3m, -20.54 over 5m, decelerating"
+     "lean": "down",
+     "text": "-123.04 over 3m, -129.35 over 5m, accelerating"
     },
     {
      "name": "S/R",
      "lean": null,
-     "text": "round high 46,415.36 (+159.38 away), low 45,796.50 (-459.49 away), target line +368.28 away (the line is a magnet)"
+     "text": "round high 46,415.36 (+265.14 away), low 46,074.53 (-75.69 away), target line -116.08 away (the line is a magnet)"
     }
    ],
-   "signal_lean": "up",
-   "gap_dir": "up",
-   "entry_price": 0.999,
-   "breakeven": 1.0,
-   "fee": 0.01,
+   "signal_lean": "down",
+   "gap_dir": "down",
+   "entry_price": 0.68,
+   "breakeven": 0.7000000000000001,
+   "fee": 0.02,
    "fvgs": {
     "bullish": [
      {
       "dir": "bullish",
-      "lo": 45883.575,
-      "hi": 46074.53,
-      "idx": 5,
-      "age_min": 10,
-      "inside": false
-     },
-     {
-      "dir": "bullish",
       "lo": 46009.59,
       "hi": 46291.635,
-      "idx": 6,
-      "age_min": 9,
+      "idx": 2,
+      "age_min": 13,
       "inside": true
      },
      {
       "dir": "bullish",
       "lo": 46248.835,
       "hi": 46307.1,
-      "idx": 9,
-      "age_min": 6,
-      "inside": true
-     },
-     {
-      "dir": "bullish",
-      "lo": 46249.315,
-      "hi": 46255.985,
-      "idx": 15,
-      "age_min": 0,
-      "inside": true
+      "idx": 5,
+      "age_min": 10,
+      "inside": false
      }
     ],
     "bearish": [
@@ -133,8 +117,24 @@
       "dir": "bearish",
       "lo": 46295.305,
       "hi": 46307.1,
-      "idx": 11,
-      "age_min": 4,
+      "idx": 7,
+      "age_min": 8,
+      "inside": false
+     },
+     {
+      "dir": "bearish",
+      "lo": 46245.115,
+      "hi": 46273.265,
+      "idx": 14,
+      "age_min": 1,
+      "inside": false
+     },
+     {
+      "dir": "bearish",
+      "lo": 46207.85,
+      "hi": 46242.135,
+      "idx": 15,
+      "age_min": 0,
       "inside": false
      }
     ]
@@ -145,31 +145,31 @@
     "big": [
      {
       "side": "YES",
-      "price": 0.98,
-      "size": 20552.01,
-      "x_median": 137.0134
+      "price": 0.12,
+      "size": 61647.34,
+      "x_median": 12.58765335802648
      },
      {
       "side": "YES",
-      "price": 0.89,
-      "size": 16466.7,
-      "x_median": 109.778
+      "price": 0.17,
+      "size": 55987.04,
+      "x_median": 11.431887443350565
      },
      {
       "side": "YES",
-      "price": 0.97,
-      "size": 13141.65,
-      "x_median": 87.611
+      "price": 0.16,
+      "size": 54200.74,
+      "x_median": 11.067146236455947
      }
     ],
     "changes": [
-     "a 113,784-lot YES order appeared at 1\u00a2",
-     "a 8,641-lot YES order appeared at 2\u00a2",
-     "a 8,353-lot YES order appeared at 6\u00a2"
+     "a 56,738-lot YES order appeared at 1\u00a2",
+     "a 42,663-lot YES order appeared at 2\u00a2",
+     "a 37,856-lot YES order appeared at 3\u00a2"
     ],
     "depth": {
-     "yes": 5509515.989999999,
-     "no": 968199.42
+     "yes": 6723468.839999997,
+     "no": 6540776.269999997
     }
    },
    "whale_trades": {
@@ -177,122 +177,114 @@
     "n": 200,
     "big": [
      {
-      "size": 4287.58,
+      "size": 1183.71,
       "side": "NO",
-      "price": 0.998,
+      "price": 0.25,
       "block": false,
-      "ts": 1796568135.0
+      "ts": 1796568394.0
      },
      {
-      "size": 2001.86,
+      "size": 635.0,
       "side": "YES",
-      "price": 0.999,
+      "price": 0.26,
       "block": false,
-      "ts": 1796568137.0
+      "ts": 1796568394.0
      },
      {
-      "size": 1895.47,
-      "side": "NO",
-      "price": 0.998,
+      "size": 465.52,
+      "side": "YES",
+      "price": 0.24,
       "block": false,
-      "ts": 1796568140.0
+      "ts": 1796568397.0
      }
     ],
-    "yes_vol": 6404.73,
-    "no_vol": 22652.93999999999,
-    "median": 28.57
+    "yes_vol": 6661.630000000005,
+    "no_vol": 2500.7499999999995,
+    "median": 12.34
    },
    "spot_whales": {
     "available": true,
     "n": 200,
     "big": [
      {
-      "size": 0.39012038,
-      "price": 46264.05,
-      "dir": "sell",
-      "ts": 1796568133.0,
-      "x_median": 1782.2668006761385
+      "size": 0.48992852,
+      "price": 46093.8,
+      "dir": "buy",
+      "ts": 1796568392.0,
+      "x_median": 2238.2407601991868
      },
      {
-      "size": 0.18640216,
-      "price": 46255.16,
-      "dir": "sell",
-      "ts": 1796568139.0,
-      "x_median": 851.5791493444195
+      "size": 0.26023465,
+      "price": 46101.74,
+      "dir": "buy",
+      "ts": 1796568393.0,
+      "x_median": 1188.883229019142
      },
      {
-      "size": 0.12607243,
-      "price": 46264.05,
-      "dir": "sell",
-      "ts": 1796568133.0,
-      "x_median": 575.9624925761799
+      "size": 0.21727914,
+      "price": 46101.23,
+      "dir": "buy",
+      "ts": 1796568393.0,
+      "x_median": 992.6407784732057
      }
     ],
     "median": 0.00021889,
-    "buy_vol": 0.27979038000000017,
-    "sell_vol": 1.138525900000001
+    "buy_vol": 1.3696238299999977,
+    "sell_vol": 0.19451978
    },
    "flip": {
     "available": true,
     "on_pace": false,
-    "rate": 10.2433333333344,
-    "need": -368.27500000000146,
-    "mins_left": 2.533864076932271
+    "rate": -41.01333333333363,
+    "need": 116.07500000000437,
+    "mins_left": 13.371772519747417
    },
    "scalp": {
-    "side": "YES",
-    "price": 0.999,
-    "bid": 0.998,
-    "target": 0.95,
-    "payoff": 1.001001001001001,
+    "side": "NO",
+    "price": 0.68,
+    "bid": 0.67,
+    "target": 0.73,
+    "payoff": 1.4705882352941175,
     "cheap": false,
-    "move_cents": -5,
-    "why": "price action leans UP"
+    "move_cents": 5,
+    "why": "price action leans DOWN"
    },
-   "rsi": 63.77084018038215,
-   "rsi_state": "hot",
+   "rsi": 55.87932956677645,
+   "rsi_state": "neutral",
    "momentum_multi": {
-    "m3": 30.7300000000032,
-    "m5": -20.540000000000873,
-    "m15": 380.84999999999854,
-    "prev3": -81.84500000000116,
-    "decelerating": true,
-    "rate_per_min": 10.2433333333344
+    "m3": -123.04000000000087,
+    "m5": -129.34999999999854,
+    "m15": 140.63500000000204,
+    "prev3": 23.94999999999709,
+    "decelerating": false,
+    "rate_per_min": -41.01333333333363
    },
    "fvg_distance": {
     "above": {
      "dir": "bearish",
-     "lo": 46295.305,
-     "hi": 46307.1,
-     "idx": 11,
-     "age_min": 4,
-     "inside": false,
-     "distance": 39.31999999999971
-    },
-    "below": {
-     "dir": "bullish",
-     "lo": 45883.575,
-     "hi": 46074.53,
-     "idx": 5,
-     "age_min": 10,
-     "inside": false,
-     "distance": 181.45500000000175
-    },
-    "inside": {
-     "dir": "bullish",
-     "lo": 46249.315,
-     "hi": 46255.985,
+     "lo": 46207.85,
+     "hi": 46242.135,
      "idx": 15,
      "age_min": 0,
+     "inside": false,
+     "distance": 57.625
+    },
+    "below": null,
+    "inside": {
+     "dir": "bullish",
+     "lo": 46009.59,
+     "hi": 46291.635,
+     "idx": 2,
+     "age_min": 13,
      "inside": true,
      "distance": 0.0
     }
    },
-   "dist_vol": 2.721018490466052,
+   "dist_vol": 0.9281769876936272,
    "skew": {
-    "yes_mid": 0.9984999999999999,
-    "market_dir": "up",
-    "edge": 99.69999999999999
+    "yes_mid": 0.325,
+    "market_dir": "down",
+    "edge": 35.0
    },
    "history": {
     "n": 0,
@@ -300,104 +292,97 @@
     "l": 0,
     "wr": null,
     "small": true,
-    "direction": "up"
+    "direction": "down"
    },
    "reversal": {
     "flag": true,
     "trigger": "whale_trade",
-    "text": "FLIP COMING \u2014 4,288-lot NO print (150x median), NO takers 22,653 vs 6,405.",
+    "text": "FLIP COMING \u2014 635-lot YES print (51x median), YES takers 6,662 vs 2,501.",
     "why": [
-     "4,288-lot NO print (150x median), NO takers 22,653 vs 6,405"
+     "635-lot YES print (51x median), YES takers 6,662 vs 2,501"
     ]
    },
    "reversal_flag": true,
-   "reversal_text": "FLIP COMING \u2014 4,288-lot NO print (150x median), NO takers 22,653 vs 6,405.",
+   "reversal_text": "FLIP COMING \u2014 635-lot YES print (51x median), YES takers 6,662 vs 2,501.",
    "reversal_trigger": "whale_trade",
    "reversal_why": [
-    "4,288-lot NO print (150x median), NO takers 22,653 vs 6,405"
+    "635-lot YES print (51x median), YES takers 6,662 vs 2,501"
    ],
    "reversal_technical": {
     "flag": true,
     "reasons": [
-     "momentum decelerating hard (+30.73 over 3m vs -81.85 the 3m before)",
-     "unfilled bullish FVG 45,883.57\u201346,074.53 below price, 181.46 away (1.3x/min vol) \u2014 acts as a magnet back the other way"
+     "unfilled bearish FVG 46,207.85\u201346,242.14 above price, 57.62 away (0.5x/min vol) \u2014 acts as a magnet back the other way"
     ],
-    "level": "high",
-    "direction": "down",
-    "flip_price": 45979.0525,
-    "eta_min": 27.035388870807722,
-    "text": "PROJECTED FLIP INCOMING \u2014 the move is UP, the signals point to a flip DOWN: momentum decelerating hard (+30.73 over 3m vs -81.85 the 3m before); unfilled bullish FVG 45,883.57\u201346,074.53 below price, 181.46 away (1.3x/min vol) \u2014 acts as a magnet back the other way. It would show around 45,979.05 (~27 min at the current rate)."
+    "level": "watch",
+    "direction": "up",
+    "flip_price": 46224.9925,
+    "eta_min": 1.8230047139142038,
+    "text": "PROJECTED FLIP INCOMING \u2014 the move is DOWN, the signals point to a flip UP: unfilled bearish FVG 46,207.85\u201346,242.14 above price, 57.62 away (0.5x/min vol) \u2014 acts as a magnet back the other way. It would show around 46,224.99 (~2 min at the current rate)."
    },
    "drivers": [
-    "gap $368.28 = 2.7x per-minute vol and 201% of the 3-min noise band",
-    "price action 3\u20130 UP (agrees with the gap)",
-    "RSI 64 (hot)",
-    "momentum +30.73/3m, +380.85/15m",
+    "gap $116.08 = 0.9x per-minute vol and 30% of the 13-min noise band",
+    "price action 1\u20132 DOWN (agrees with the gap)",
+    "RSI 56 (neutral)",
+    "momentum -123.04/3m, +140.64/15m",
     "Fear & Greed 8 (Extreme Fear), -1 vs yesterday \u2014 an extreme reading, contrarian tilt UP"
    ],
    "gate_k": 1.15,
-   "quote_age": 0.13144278526306152,
-   "bars_note": "21 live 1-min bars this session",
-   "close_time": "2026-12-06T14:45:00Z",
-   "secs_left": 152.03184461593628,
-   "phase": "called",
+   "quote_age": 0.15827417373657227,
+   "bars_note": "25 live 1-min bars this session",
+   "close_time": "2026-12-06T15:00:00Z",
+   "secs_left": 802.306351184845,
+   "phase": "lean",
    "expected": {
-    "dir": "UP",
-    "text": "Expected: UP \u2014 FIRM \u2014 spot is UP of the line by 2.7x per-minute vol; price action leans UP; 3-min momentum +30.73 \u2014 buy YES at 100\u00a2",
+    "dir": "DOWN",
+    "text": "Expected: DOWN \u2014 FIRM \u2014 spot is DOWN of the line by 0.9x per-minute vol; price action leans DOWN; 3-min momentum -123.04 \u2014 buy NO at 68\u00a2",
     "votes": {
-     "up": 7.7605092452330275,
-     "down": 0.5
+     "up": 2.6,
+     "down": 4.764088493846814
     },
     "why": [
-     "spot is UP of the line by 2.7x per-minute vol",
-     "price action leans UP",
-     "3-min momentum +30.73",
-     "unfilled FVG 0.3x vol UP of spot (magnet)",
+     "spot is DOWN of the line by 0.9x per-minute vol",
+     "price action leans DOWN",
+     "3-min momentum -123.04",
+     "unfilled FVG 0.5x vol UP of spot (magnet)",
      "fear & greed 8 (Extreme Fear)",
-     "book is priced UP (YES mid 100\u00a2)",
-     "5-min momentum -20.54",
-     "15-min momentum +380.85",
-     "RSI 64 firm"
+     "book is priced DOWN (YES mid 32\u00a2)",
+     "5-min momentum -129.35",
+     "15-min momentum +140.64",
+     "RSI 56 firm"
     ],
     "drivers": [
-     "spot is UP of the line by 2.7x per-minute vol",
-     "price action leans UP",
-     "3-min momentum +30.73"
+     "spot is DOWN of the line by 0.9x per-minute vol",
+     "price action leans DOWN",
+     "3-min momentum -123.04"
     ],
-    "strength": 0.9394710440777558,
-    "net": 7.2605092452330275,
+    "strength": 0.646935258562893,
+    "net": 2.164088493846814,
     "firm": true,
-    "entry_price": 0.999,
-    "entry_cents": 100,
-    "side": "YES"
+    "entry_price": 0.68,
+    "entry_cents": 68,
+    "side": "NO"
    },
-   "fired_call": "NO CALL",
-   "fired_mark": 6,
-   "fired_ts": 1796567772.8331242,
-   "fired_price_label": "UP \u2014 YES costs 97\u00a2",
-   "fired_entry_price": 0.974,
-   "fired_reason": "CALL UP \u2014 STRONG \u2014 driven by gap $484.53 = 3.4x per-minute vol and 135% of the 9-min noise band; price action 3\u20130 UP (agrees with the gap); RSI 65 (hot). PRICED OUT \u2014 costs 97\u00a2 to win 3\u00a2; edge -9.8 pts (88% us vs 97% market). Call stands; don't buy it here.",
-   "fired_drivers": [
-    "gap $484.53 = 3.4x per-minute vol and 135% of the 9-min noise band",
-    "price action 3\u20130 UP (agrees with the gap)",
-    "RSI 65 (hot)",
-    "momentum +80.60/3m, +469.90/15m",
-    "Fear & Greed 8 (Extreme Fear), -1 vs yesterday \u2014 an extreme reading, contrarian tilt UP"
-   ],
+   "fired_call": null,
+   "fired_mark": null,
+   "fired_ts": null,
+   "fired_price_label": null,
+   "fired_entry_price": null,
+   "fired_reason": null,
+   "fired_drivers": null,
    "live_edge_points": null,
    "win_prob": null,
    "win_prob_model": null,
    "win_prob_market": null,
-   "lean_entry_price": 0.999,
-   "lean_entry_cents": 100,
-   "call_entry_cents": 100,
+   "lean_entry_price": 0.68,
+   "lean_entry_cents": 68,
+   "call_entry_cents": 68,
    "no_edge": true,
-   "no_edge_price": 0.999,
-   "edge_points": -4.218984807196557,
-   "cand_model_p": 0.9563101519280344,
-   "cand_market_p": 0.9984999999999999,
+   "no_edge_price": 0.68,
+   "edge_points": -7.481494762101604,
+   "cand_model_p": 0.600185052378984,
+   "cand_market_p": 0.675,
    "tradeable": false,
-   "side_ask": 0.999,
+   "side_ask": 0.68,
    "max_call_price": 0.65,
    "min_edge_points": 3.0,
    "fear_greed": {
@@ -417,47 +402,47 @@
    "confidence": "UNKNOWN",
    "confidence_label": "NO READ",
    "confidence_note": "not enough data to price the call right now",
-   "elapsed_min": 12.468016934394836,
-   "bars": "21 live 1-min bars this session"
+   "elapsed_min": 1.6298978924751282,
+   "bars": "25 live 1-min bars this session"
   },
   "sol": {
    "label": "SOL",
    "dec": 2,
-   "spot": 60.945,
+   "spot": 60.93,
    "spot_source": "Coinbase spot",
    "spot_age": 2.002716064453125e-05,
    "closed": false,
-   "tier": "medium",
-   "tier_label": "MEDIUM",
+   "tier": "coin_flip",
+   "tier_label": "COIN FLIP",
    "asset": "sol",
-   "ticker": "KXSOL15M-26DEC060945-45",
-   "target": 60.5635,
-   "gap": 0.3815000000000026,
-   "gap_pct": 0.6259742390680164,
-   "sigma": 0.12478247740234437,
-   "band": 0.1687375326711529,
+   "ticker": "KXSOL15M-26DEC061000-00",
+   "target": 60.9727,
+   "gap": -0.04270000000000351,
+   "gap_pct": -0.07008042015428116,
+   "sigma": 0.11562102846031962,
+   "band": 0.35933385029551546,
    "nbars": 15,
-   "yes_bid": 0.998,
-   "yes_ask": 0.999,
-   "no_bid": 0.001,
-   "no_ask": 0.002,
-   "spread": 0.0010000000000000009,
-   "no_bid_eff": 0.001,
-   "no_ask_eff": 0.002,
-   "price_label": "UP \u2014 YES costs 100\u00a2",
-   "price_yes": "YES 100\u00a2 / 100\u00a2",
-   "price_no": "NO 0\u00a2 / 0\u00a2",
-   "open_interest": 28960.03,
-   "mins_left": 2.5309194882710773,
-   "call": "UP",
+   "yes_bid": 0.51,
+   "yes_ask": 0.52,
+   "no_bid": 0.48,
+   "no_ask": 0.49,
+   "spread": 0.010000000000000009,
+   "no_bid_eff": 0.48,
+   "no_ask_eff": 0.49,
+   "price_label": "DOWN \u2014 NO costs 49\u00a2",
+   "price_yes": "YES 51\u00a2 / 52\u00a2",
+   "price_no": "NO 48\u00a2 / 49\u00a2",
+   "open_interest": 4600.59,
+   "mins_left": 13.368563834826151,
+   "call": "DOWN",
    "weak": false,
-   "conviction": "medium",
-   "reason": "CALL UP \u2014 MEDIUM \u2014 driven by gap $0.38 = 3.1x per-minute vol and 226% of the 3-min noise band; price action 1\u20132 DOWN (does not confirm the gap); RSI 62 (hot). Downgraded from a clean read by: the price action leans DOWN against a UP gap; an unfilled bullish AND bearish gap are both open (chop). PRICED OUT \u2014 costs 100\u00a2 to win 0\u00a2; edge -2.6 pts (97% us vs 100% market). Call stands; don't buy it here.",
+   "conviction": "coin_flip",
+   "reason": "CALL DOWN \u2014 COIN FLIP \u2014 driven by gap $0.04 = 0.4x per-minute vol and 12% of the 13-min noise band; price action 1\u20132 DOWN (agrees with the gap); RSI 61 (hot). COIN FLIP \u2014 the gap is INSIDE the noise band ($0.04 vs a $0.36 band over the 13 min still to run). This is a direction because a call is made every round, not because the read is good. Near 50/50 \u2014 size it that way or skip it. Market disagrees: YES mid 52\u00a2 prices the other side. BUY \u2014 49\u00a2 to win 51\u00a2, edge +5.5 pts (54% us vs 48% market). FLIP COMING \u2014 3,503-lot YES order just stacked.",
    "signals": [
     {
      "name": "FVG",
      "lean": "up",
-     "text": "bearish, 60.97\u201361.06, unfilled, price below it \u2014 magnet pulls UP"
+     "text": "bearish, 60.98\u201360.99, unfilled, price below it \u2014 magnet pulls UP"
     },
     {
      "name": "Sweep",
@@ -472,51 +457,43 @@
     {
      "name": "Momentum",
      "lean": "down",
-     "text": "-0.02 over 3m, -0.09 over 5m, decelerating"
+     "text": "-0.07 over 3m, -0.09 over 5m, accelerating"
     },
     {
      "name": "S/R",
      "lean": null,
-     "text": "round high 61.25 (+0.30 away), low 60.48 (-0.47 away), target line +0.38 away (the line is a magnet)"
+     "text": "round high 61.25 (+0.32 away), low 60.78 (-0.15 away), target line -0.04 away (the line is a magnet)"
     }
    ],
    "signal_lean": "down",
-   "gap_dir": "up",
-   "entry_price": 0.999,
-   "breakeven": 1.0,
-   "fee": 0.01,
+   "gap_dir": "down",
+   "entry_price": 0.49,
+   "breakeven": 0.51,
+   "fee": 0.02,
    "fvgs": {
     "bullish": [
      {
       "dir": "bullish",
-      "lo": 60.56,
-      "hi": 60.78,
-      "idx": 5,
-      "age_min": 10,
-      "inside": false
-     },
-     {
-      "dir": "bullish",
       "lo": 60.65,
       "hi": 60.92,
-      "idx": 6,
-      "age_min": 9,
+      "idx": 2,
+      "age_min": 13,
       "inside": false
      },
      {
       "dir": "bullish",
       "lo": 60.98,
       "hi": 61.05,
-      "idx": 8,
-      "age_min": 7,
+      "idx": 4,
+      "age_min": 11,
       "inside": false
      },
      {
       "dir": "bullish",
       "lo": 61.03,
       "hi": 61.19,
-      "idx": 9,
-      "age_min": 6,
+      "idx": 5,
+      "age_min": 10,
       "inside": false
      }
     ],
@@ -525,16 +502,24 @@
       "dir": "bearish",
       "lo": 61.115,
       "hi": 61.19,
-      "idx": 11,
-      "age_min": 4,
+      "idx": 7,
+      "age_min": 8,
       "inside": false
      },
      {
       "dir": "bearish",
       "lo": 60.97,
       "hi": 61.06,
-      "idx": 13,
-      "age_min": 2,
+      "idx": 9,
+      "age_min": 6,
+      "inside": false
+     },
+     {
+      "dir": "bearish",
+      "lo": 60.975,
+      "hi": 60.99,
+      "idx": 14,
+      "age_min": 1,
       "inside": false
      }
     ]
@@ -542,34 +527,15 @@
    "chop": true,
    "whale_orders": {
     "available": true,
-    "big": [
-     {
-      "side": "YES",
-      "price": 0.98,
-      "size": 3798.21,
-      "x_median": 15.296242599975837
-     },
-     {
-      "side": "YES",
-      "price": 0.86,
-      "size": 857.0,
-      "x_median": 3.4513309975433932
-     },
-     {
-      "side": "YES",
-      "price": 0.85,
-      "size": 760.0,
-      "x_median": 3.060690266199509
-     }
-    ],
+    "big": [],
     "changes": [
-     "a 315,685-lot YES order appeared at 0\u00a2",
-     "a 58,295-lot YES order appeared at 1\u00a2",
-     "a 94,584-lot YES order appeared at 1\u00a2"
+     "a 3,503-lot YES order appeared at 5\u00a2",
+     "a 3,003-lot YES order appeared at 5\u00a2",
+     "a 3,281-lot YES order appeared at 5\u00a2"
     ],
     "depth": {
-     "yes": 796125.8599999999,
-     "no": 2769.46
+     "yes": 337059.56,
+     "no": 318696.75
     }
    },
    "whale_trades": {
@@ -577,115 +543,114 @@
     "n": 200,
     "big": [
      {
-      "size": 663.76,
+      "size": 500.0,
       "side": "NO",
-      "price": 0.997,
+      "price": 0.43,
       "block": false,
-      "ts": 1796568099.0
+      "ts": 1796568391.0
      },
      {
-      "size": 543.35,
-      "side": "YES",
-      "price": 0.999,
+      "size": 325.0,
+      "side": "NO",
+      "price": 0.44,
       "block": false,
-      "ts": 1796568147.0
+      "ts": 1796568391.0
      },
      {
-      "size": 504.78,
+      "size": 172.0,
       "side": "NO",
-      "price": 0.997,
+      "price": 0.44,
       "block": false,
-      "ts": 1796568099.0
+      "ts": 1796568391.0
      }
     ],
-    "yes_vol": 4463.220000000002,
-    "no_vol": 7048.470000000001,
-    "median": 15.66
+    "yes_vol": 2911.65,
+    "no_vol": 4896.6100000000015,
+    "median": 16.205000000000002
    },
    "spot_whales": {
     "available": true,
     "n": 200,
     "big": [
      {
-      "size": 614.49917513,
-      "price": 61.01,
+      "size": 30898.66476775,
+      "price": 61.02,
       "dir": "buy",
-      "ts": 1796568110.0,
-      "x_median": 76.45791943570062
+      "ts": 1796568373.0,
+      "x_median": 57833.268984490285
      },
      {
-      "size": 443.97175293,
+      "size": 1213.49810369,
       "price": 61.01,
       "dir": "buy",
-      "ts": 1796568110.0,
-      "x_median": 55.24036140498882
+      "ts": 1796568373.0,
+      "x_median": 2271.3137532118385
      },
      {
-      "size": 337.82151958,
+      "size": 498.39545851,
       "price": 61.01,
       "dir": "buy",
-      "ts": 1796568110.0,
-      "x_median": 42.03281562132175
+      "ts": 1796568373.0,
+      "x_median": 932.8506208702465
      }
     ],
-    "median": 8.037089940000001,
-    "buy_vol": 6451.65623147,
-    "sell_vol": 455.51955906
+    "median": 0.5342714550000001,
+    "buy_vol": 35594.23248183999,
+    "sell_vol": 1454.7601639700001
    },
    "flip": {
     "available": true,
     "on_pace": false,
-    "eta": 57.22499999999145,
-    "rate": -0.006666666666667709,
-    "need": -0.3815000000000026,
-    "mins_left": 2.5309194882710773
+    "rate": -0.023333333333333428,
+    "need": 0.04270000000000351,
+    "mins_left": 13.368563834826151
    },
    "scalp": {
     "side": "NO",
-    "price": 0.002,
-    "bid": 0.001,
-    "target": 0.05,
-    "payoff": 500.0,
-    "cheap": true,
+    "price": 0.49,
+    "bid": 0.48,
+    "target": 0.54,
+    "payoff": 2.0408163265306123,
+    "cheap": false,
     "move_cents": 5,
     "why": "price action leans DOWN"
    },
-   "rsi": 62.493210211841415,
+   "rsi": 61.3946117274169,
    "rsi_state": "hot",
    "momentum_multi": {
-    "m3": -0.020000000000003126,
-    "m5": -0.08500000000000085,
-    "m15": 0.35999999999999943,
-    "prev3": -0.22499999999999432,
-    "decelerating": true,
-    "rate_per_min": -0.006666666666667709
+    "m3": -0.07000000000000028,
+    "m5": -0.09499999999999886,
+    "m15": 0.28000000000000114,
+    "prev3": 0.07000000000000028,
+    "decelerating": false,
+    "rate_per_min": -0.023333333333333428
    },
    "fvg_distance": {
     "above": {
      "dir": "bearish",
      "lo": 60.97,
      "hi": 61.06,
-     "idx": 13,
-     "age_min": 2,
+     "idx": 9,
+     "age_min": 6,
      "inside": false,
-     "distance": 0.02499999999999858
+     "distance": 0.03999999999999915
     },
     "below": {
      "dir": "bullish",
      "lo": 60.65,
      "hi": 60.92,
-     "idx": 6,
-     "age_min": 9,
+     "idx": 2,
+     "age_min": 13,
      "inside": false,
-     "distance": 0.02499999999999858
+     "distance": 0.00999999999999801
     },
     "inside": null
    },
-   "dist_vol": 3.057320290010808,
+   "dist_vol": 0.36930998252327324,
    "skew": {
-    "yes_mid": 0.9984999999999999,
+    "yes_mid": 0.515,
     "market_dir": "up",
-    "edge": 99.69999999999999
+    "edge": 3.0000000000000027
    },
    "history": {
     "n": 0,
@@ -693,100 +658,98 @@
     "l": 0,
     "wr": null,
     "small": true,
-    "direction": "up"
+    "direction": "down"
    },
    "reversal": {
-    "flag": false,
-    "text": "",
-    "why": [],
-    "trigger": null
+    "flag": true,
+    "trigger": "whale_order",
+    "text": "FLIP COMING \u2014 3,503-lot YES order just stacked.",
+    "why": [
+     "3,503-lot YES order just stacked"
+    ]
    },
-   "reversal_flag": false,
-   "reversal_text": "",
-   "reversal_trigger": null,
-   "reversal_why": [],
+   "reversal_flag": true,
+   "reversal_text": "FLIP COMING \u2014 3,503-lot YES order just stacked.",
+   "reversal_trigger": "whale_order",
+   "reversal_why": [
+    "3,503-lot YES order just stacked"
+   ],
    "reversal_technical": {
     "flag": true,
     "reasons": [
-     "momentum decelerating hard (-0.02 over 3m vs -0.22 the 3m before)",
-     "unfilled bullish FVG 60.65\u201360.92 below price, 0.02 away (0.2x/min vol) \u2014 acts as a magnet back the other way"
+     "unfilled bearish FVG 60.97\u201361.06 above price, 0.04 away (0.3x/min vol) \u2014 acts as a magnet back the other way",
+     "price is sitting on the target line ($0.04 away, under half a minute's vol) \u2014 it can flip either side on one print"
     ],
     "level": "high",
-    "direction": "down",
-    "flip_price": 60.785,
-    "eta_min": 23.999999999996803,
-    "text": "PROJECTED FLIP INCOMING \u2014 the move is UP, the signals point to a flip DOWN: momentum decelerating hard (-0.02 over 3m vs -0.22 the 3m before); unfilled bullish FVG 60.65\u201360.92 below price, 0.02 away (0.2x/min vol) \u2014 acts as a magnet back the other way. It would show around 60.78 (~24 min at the current rate)."
+    "direction": "up",
+    "flip_price": 61.015,
+    "eta_min": 3.6428571428571646,
+    "text": "PROJECTED FLIP INCOMING \u2014 the move is DOWN, the signals point to a flip UP: unfilled bearish FVG 60.97\u201361.06 above price, 0.04 away (0.3x/min vol) \u2014 acts as a magnet back the other way; price is sitting on the target line ($0.04 away, under half a minute's vol) \u2014 it can flip either side on one print. It would show around 61.02 (~4 min at the current rate)."
    },
    "drivers": [
-    "gap $0.38 = 3.1x per-minute vol and 226% of the 3-min noise band",
-    "price action 1\u20132 DOWN (does not confirm the gap)",
-    "RSI 62 (hot)",
-    "momentum -0.02/3m, +0.36/15m",
+    "gap $0.04 = 0.4x per-minute vol and 12% of the 13-min noise band",
+    "price action 1\u20132 DOWN (agrees with the gap)",
+    "RSI 61 (hot)",
+    "momentum -0.07/3m, +0.28/15m",
     "Fear & Greed 8 (Extreme Fear), -1 vs yesterday \u2014 an extreme reading, contrarian tilt UP"
    ],
    "gate_k": 1.15,
-   "quote_age": 0.161726713180542,
-   "bars_note": "21 live 1-min bars this session",
-   "close_time": "2026-12-06T14:45:00Z",
-   "secs_left": 151.85516929626465,
-   "phase": "called",
+   "quote_age": 0.1446387767791748,
+   "bars_note": "25 live 1-min bars this session",
+   "close_time": "2026-12-06T15:00:00Z",
+   "secs_left": 802.1138300895691,
+   "phase": "lean",
    "expected": {
-    "dir": "UP",
-    "text": "Expected: UP \u2014 FIRM \u2014 spot is UP of the line by 3.1x per-minute vol; price action leans DOWN; 3-min momentum -0.02 \u2014 buy YES at 100\u00a2",
+    "dir": "DOWN",
+    "text": "Expected: DOWN \u2014 FIRM \u2014 price action leans DOWN; spot is DOWN of the line by 0.4x per-minute vol; 3-min momentum -0.07 \u2014 buy NO at 49\u00a2",
     "votes": {
-     "up": 5.8,
-     "down": 2.6
+     "up": 2.4000000000000004,
+     "down": 4.684654991261636
     },
     "why": [
-     "spot is UP of the line by 3.1x per-minute vol",
      "price action leans DOWN",
-     "3-min momentum -0.02",
-     "unfilled FVG 0.2x vol UP of spot (magnet)",
+     "spot is DOWN of the line by 0.4x per-minute vol",
+     "3-min momentum -0.07",
+     "unfilled FVG 0.1x vol DOWN of spot (magnet)",
      "fear & greed 8 (Extreme Fear)",
-     "book is priced UP (YES mid 100\u00a2)",
+     "book is priced UP (YES mid 52\u00a2)",
      "5-min momentum -0.09",
-     "15-min momentum +0.36",
-     "RSI 62 firm"
+     "15-min momentum +0.28",
+     "RSI 61 firm"
     ],
     "drivers": [
-     "spot is UP of the line by 3.1x per-minute vol",
      "price action leans DOWN",
-     "3-min momentum -0.02"
+     "spot is DOWN of the line by 0.4x per-minute vol",
+     "3-min momentum -0.07"
     ],
-    "strength": 0.6904761904761905,
-    "net": 3.1999999999999997,
+    "strength": 0.6612396788608321,
+    "net": 2.284654991261636,
     "firm": true,
-    "entry_price": 0.999,
-    "entry_cents": 100,
-    "side": "YES"
+    "entry_price": 0.49,
+    "entry_cents": 49,
+    "side": "NO"
    },
-   "fired_call": "NO CALL",
-   "fired_mark": 6,
-   "fired_ts": 1796567773.0020804,
-   "fired_price_label": "UP \u2014 YES costs 98\u00a2",
-   "fired_entry_price": 0.983,
-   "fired_reason": "CALL UP \u2014 STRONG \u2014 driven by gap $0.69 = 6.0x per-minute vol and 237% of the 9-min noise band; price action 2\u20131 UP (agrees with the gap); RSI 72 (overbought). Downgraded from a clean read by: RSI 72 is overbought against the move; an unfilled bullish AND bearish gap are both open (chop). PRICED OUT \u2014 costs 98\u00a2 to win 2\u00a2; edge -0.4 pts (98% us vs 98% market). Call stands; don't buy it here.",
-   "fired_drivers": [
-    "gap $0.69 = 6.0x per-minute vol and 237% of the 9-min noise band",
-    "price action 2\u20131 UP (agrees with the gap)",
-    "RSI 72 (overbought)",
-    "momentum +0.27/3m, +0.55/15m",
-    "Fear & Greed 8 (Extreme Fear), -1 vs yesterday \u2014 an extreme reading, contrarian tilt UP"
-   ],
+   "fired_call": null,
+   "fired_mark": null,
+   "fired_ts": null,
+   "fired_price_label": null,
+   "fired_entry_price": null,
+   "fired_reason": null,
+   "fired_drivers": null,
    "live_edge_points": null,
    "win_prob": null,
    "win_prob_model": null,
    "win_prob_market": null,
-   "lean_entry_price": 0.999,
-   "lean_entry_cents": 100,
-   "call_entry_cents": 100,
-   "no_edge": true,
-   "no_edge_price": 0.999,
-   "edge_points": -2.5817250981375883,
-   "cand_model_p": 0.9726827490186241,
-   "cand_market_p": 0.9984999999999999,
-   "tradeable": false,
-   "side_ask": 0.999,
+   "lean_entry_price": 0.49,
+   "lean_entry_cents": 49,
+   "call_entry_cents": 49,
+   "no_edge": false,
+   "no_edge_price": null,
+   "edge_points": 5.5227289588194335,
+   "cand_model_p": 0.5402272895881943,
+   "cand_market_p": 0.485,
+   "tradeable": true,
+   "side_ask": 0.49,
    "max_call_price": 0.65,
    "min_edge_points": 3.0,
    "fear_greed": {
@@ -806,47 +769,47 @@
    "confidence": "UNKNOWN",
    "confidence_label": "NO READ",
    "confidence_note": "not enough data to price the call right now",
-   "elapsed_min": 12.47133625348409,
-   "bars": "21 live 1-min bars this session"
+   "elapsed_min": 1.6334759831428527,
+   "bars": "25 live 1-min bars this session"
   },
   "eth": {
    "label": "ETH",
    "dec": 2,
-   "spot": 1435.115,
+   "spot": 1430.895,
    "spot_source": "Coinbase spot",
-   "spot_age": 1.5974044799804688e-05,
+   "spot_age": 2.09808349609375e-05,
    "closed": false,
-   "tier": "strong",
-   "tier_label": "STRONG",
+   "tier": "coin_flip",
+   "tier_label": "COIN FLIP",
    "asset": "eth",
-   "ticker": "KXETH15M-26DEC060945-45",
-   "target": 1425.79,
-   "gap": 9.325000000000045,
-   "gap_pct": 0.6497737115144114,
-   "sigma": 3.145011817677862,
-   "band": 4.2503823770094495,
+   "ticker": "KXETH15M-26DEC061000-00",
+   "target": 1433.97,
+   "gap": -3.0750000000000455,
+   "gap_pct": -0.21490046439466526,
+   "sigma": 2.7204642169224664,
+   "band": 8.45366877302733,
    "nbars": 15,
-   "yes_bid": 0.997,
-   "yes_ask": 0.998,
-   "no_bid": 0.002,
-   "no_ask": 0.003,
-   "spread": 0.0010000000000000009,
-   "no_bid_eff": 0.002,
-   "no_ask_eff": 0.003,
-   "price_label": "UP \u2014 YES costs 100\u00a2",
-   "price_yes": "YES 100\u00a2 / 100\u00a2",
-   "price_no": "NO 0\u00a2 / 0\u00a2",
-   "open_interest": 52083.4,
-   "mins_left": 2.5279797434806826,
-   "call": "UP",
+   "yes_bid": 0.21,
+   "yes_ask": 0.22,
+   "no_bid": 0.78,
+   "no_ask": 0.79,
+   "spread": 0.010000000000000009,
+   "no_bid_eff": 0.78,
+   "no_ask_eff": 0.79,
+   "price_label": "DOWN \u2014 NO costs 79\u00a2",
+   "price_yes": "YES 21\u00a2 / 22\u00a2",
+   "price_no": "NO 78\u00a2 / 79\u00a2",
+   "open_interest": 8382.55,
+   "mins_left": 13.364926290512084,
+   "call": "DOWN",
    "weak": false,
-   "conviction": "strong",
-   "reason": "CALL UP \u2014 STRONG \u2014 driven by gap $9.33 = 3.0x per-minute vol and 219% of the 3-min noise band; price action 3\u20130 UP (agrees with the gap); RSI 64 (hot). Downgraded from a clean read by: an unfilled bullish AND bearish gap are both open (chop). PRICED OUT \u2014 costs 100\u00a2 to win 0\u00a2; edge -2.9 pts (97% us vs 100% market). Call stands; don't buy it here.",
+   "conviction": "coin_flip",
+   "reason": "CALL DOWN \u2014 COIN FLIP \u2014 driven by gap $3.08 = 1.1x per-minute vol and 36% of the 13-min noise band; price action 2\u20131 UP (does not confirm the gap); RSI 52 (neutral). COIN FLIP \u2014 the gap is INSIDE the noise band ($3.08 vs a $8.45 band over the 13 min still to run). This is a direction because a call is made every round, not because the read is good. Near 50/50 \u2014 size it that way or skip it. PRICED OUT \u2014 costs 79\u00a2 to win 21\u00a2; edge -16.4 pts (62% us vs 78% market). Call stands; don't buy it here. FLIP COMING \u2014 7,782-lot YES order just stacked.",
    "signals": [
     {
      "name": "FVG",
      "lean": "up",
-     "text": "bullish, 1,434.44\u20131,435.12, unfilled, price inside it \u2014 leans UP if it holds"
+     "text": "bearish, 1,431.01\u20131,433.72, unfilled, price below it \u2014 magnet pulls UP"
     },
     {
      "name": "Sweep",
@@ -860,70 +823,86 @@
     },
     {
      "name": "Momentum",
-     "lean": "up",
-     "text": "+2.78 over 3m, +0.02 over 5m, accelerating"
+     "lean": "down",
+     "text": "-4.33 over 3m, -3.54 over 5m, accelerating"
     },
     {
      "name": "S/R",
      "lean": null,
-     "text": "round high 1,438.26 (+3.14 away), low 1,423.04 (-12.08 away), target line +9.33 away (the line is a magnet)"
+     "text": "round high 1,438.26 (+7.37 away), low 1,430.89 (-0.00 away), target line -3.08 away (the line is a magnet)"
     }
    ],
    "signal_lean": "up",
-   "gap_dir": "up",
-   "entry_price": 0.998,
-   "breakeven": 1.0,
-   "fee": 0.01,
+   "gap_dir": "down",
+   "entry_price": 0.79,
+   "breakeven": 0.81,
+   "fee": 0.02,
    "fvgs": {
     "bullish": [
      {
       "dir": "bullish",
-      "lo": 1425.14,
-      "hi": 1431.665,
-      "idx": 5,
-      "age_min": 10,
-      "inside": false
-     },
-     {
-      "dir": "bullish",
       "lo": 1429.42,
       "hi": 1436.05,
-      "idx": 6,
-      "age_min": 9,
+      "idx": 2,
+      "age_min": 13,
       "inside": true
      },
      {
       "dir": "bullish",
       "lo": 1434.445,
-      "hi": 1435.115,
-      "idx": 15,
-      "age_min": 0,
-      "inside": true
+      "hi": 1435.01,
+      "idx": 11,
+      "age_min": 4,
+      "inside": false
+     },
+     {
+      "dir": "bullish",
+      "lo": 1434.43,
+      "hi": 1434.965,
+      "idx": 12,
+      "age_min": 3,
+      "inside": false
      }
     ],
     "bearish": [
      {
       "dir": "bearish",
-      "lo": 1425.14,
-      "hi": 1425.58,
-      "idx": 3,
-      "age_min": 12,
-      "inside": false
-     },
-     {
-      "dir": "bearish",
       "lo": 1435.32,
       "hi": 1436.445,
-      "idx": 11,
-      "age_min": 4,
+      "idx": 7,
+      "age_min": 8,
       "inside": false
      },
      {
       "dir": "bearish",
       "lo": 1434.01,
       "hi": 1435.095,
-      "idx": 12,
-      "age_min": 3,
+      "idx": 8,
+      "age_min": 7,
+      "inside": false
+     },
+     {
+      "dir": "bearish",
+      "lo": 1434.14,
+      "hi": 1435.01,
+      "idx": 13,
+      "age_min": 2,
+      "inside": false
+     },
+     {
+      "dir": "bearish",
+      "lo": 1432.795,
+      "hi": 1434.965,
+      "idx": 14,
+      "age_min": 1,
+      "inside": false
+     },
+     {
+      "dir": "bearish",
+      "lo": 1431.005,
+      "hi": 1433.725,
+      "idx": 15,
+      "age_min": 0,
       "inside": false
      }
     ]
@@ -934,25 +913,19 @@
     "big": [
      {
       "side": "YES",
-      "price": 0.97,
-      "size": 6289.58,
-      "x_median": 12.57916
-     },
-     {
-      "side": "YES",
-      "price": 0.98,
-      "size": 5087.49,
-      "x_median": 10.17498
+      "price": 0.11,
+      "size": 3419.64,
+      "x_median": 4.043250784792466
      }
     ],
     "changes": [
-     "a 51,750-lot YES order appeared at 3\u00a2",
-     "a 14,328-lot YES order appeared at 9\u00a2",
-     "a 5,601-lot YES order appeared at 18\u00a2"
+     "a 7,782-lot YES order appeared at 1\u00a2",
+     "a 2,027-lot YES order appeared at 4\u00a2",
+     "a 1,703-lot YES order appeared at 6\u00a2"
     ],
     "depth": {
-     "yes": 1094839.3800000001,
-     "no": 18832.66
+     "yes": 288656.57999999996,
+     "no": 303518.49000000005
     }
    },
    "whale_trades": {
@@ -960,122 +933,114 @@
     "n": 200,
     "big": [
      {
-      "size": 1500.0,
-      "side": "YES",
-      "price": 0.994,
-      "block": false,
-      "ts": 1796568087.0
-     },
-     {
-      "size": 1500.0,
-      "side": "YES",
-      "price": 0.995,
-      "block": false,
-      "ts": 1796568087.0
-     },
-     {
-      "size": 907.42,
+      "size": 500.0,
       "side": "NO",
-      "price": 0.997,
+      "price": 0.24,
       "block": false,
-      "ts": 1796568130.0
+      "ts": 1796568391.0
+     },
+     {
+      "size": 484.8,
+      "side": "YES",
+      "price": 0.22,
+      "block": false,
+      "ts": 1796568391.0
+     },
+     {
+      "size": 449.0,
+      "side": "NO",
+      "price": 0.25,
+      "block": false,
+      "ts": 1796568391.0
      }
     ],
-    "yes_vol": 13926.949999999999,
-    "no_vol": 7726.900000000001,
-    "median": 34.95
+    "yes_vol": 7045.880000000001,
+    "no_vol": 4595.219999999999,
+    "median": 25.0
    },
    "spot_whales": {
     "available": true,
     "n": 200,
     "big": [
      {
-      "size": 4.18880688,
-      "price": 1434.86,
+      "size": 70.89325252,
+      "price": 1427.53,
       "dir": "sell",
-      "ts": 1796568123.0,
-      "x_median": 1034.8648375552937
+      "ts": 1796568391.0,
+      "x_median": 139.82890043392504
      },
      {
-      "size": 3.79380519,
-      "price": 1435.07,
+      "size": 26.3035904,
+      "price": 1427.52,
+      "dir": "sell",
+      "ts": 1796568391.0,
+      "x_median": 51.88084891518738
+     },
+     {
+      "size": 13.88330162,
+      "price": 1428.11,
       "dir": "buy",
-      "ts": 1796568088.0,
-      "x_median": 937.2777748268454
-     },
-     {
-      "size": 3.53363476,
-      "price": 1434.17,
-      "dir": "sell",
-      "ts": 1796568079.0,
-      "x_median": 873.0014218003623
+      "ts": 1796568391.0,
+      "x_median": 27.383237909270214
      }
     ],
-    "median": 0.0040476850000000005,
-    "buy_vol": 17.45116255,
-    "sell_vol": 23.668472299999994
+    "median": 0.507,
+    "buy_vol": 193.71029453999998,
+    "sell_vol": 155.50761778
    },
    "flip": {
     "available": true,
     "on_pace": false,
-    "rate": 0.9250000000000304,
-    "need": -9.325000000000045,
-    "mins_left": 2.5279797434806826
+    "rate": -1.4416666666666818,
+    "need": 3.0750000000000455,
+    "mins_left": 13.364926290512084
    },
    "scalp": {
     "side": "YES",
-    "price": 0.998,
-    "bid": 0.997,
-    "target": 0.95,
-    "payoff": 1.002004008016032,
+    "price": 0.22,
+    "bid": 0.21,
+    "target": 0.27,
+    "payoff": 4.545454545454546,
     "cheap": false,
-    "move_cents": -5,
+    "move_cents": 5,
     "why": "price action leans UP"
    },
-   "rsi": 63.76056226802486,
-   "rsi_state": "hot",
+   "rsi": 52.36103707955756,
+   "rsi_state": "neutral",
    "momentum_multi": {
-    "m3": 2.775000000000091,
-    "m5": 0.01999999999998181,
-    "m15": 9.329999999999927,
-    "prev3": -4.105000000000018,
+    "m3": -4.3250000000000455,
+    "m5": -3.535000000000082,
+    "m15": 1.474999999999909,
+    "prev3": 0.775000000000091,
     "decelerating": false,
-    "rate_per_min": 0.9250000000000304
+    "rate_per_min": -1.4416666666666818
    },
    "fvg_distance": {
     "above": {
      "dir": "bearish",
-     "lo": 1435.32,
-     "hi": 1436.445,
-     "idx": 11,
-     "age_min": 4,
-     "inside": false,
-     "distance": 0.20499999999992724
-    },
-    "below": {
-     "dir": "bearish",
-     "lo": 1434.01,
-     "hi": 1435.095,
-     "idx": 12,
-     "age_min": 3,
-     "inside": false,
-     "distance": 0.01999999999998181
-    },
-    "inside": {
-     "dir": "bullish",
-     "lo": 1434.445,
-     "hi": 1435.115,
+     "lo": 1431.005,
+     "hi": 1433.725,
      "idx": 15,
      "age_min": 0,
+     "inside": false,
+     "distance": 0.11000000000012733
+    },
+    "below": null,
+    "inside": {
+     "dir": "bullish",
+     "lo": 1429.42,
+     "hi": 1436.05,
+     "idx": 2,
+     "age_min": 13,
      "inside": true,
      "distance": 0.0
     }
    },
-   "dist_vol": 2.965012706020677,
+   "dist_vol": 1.130321796137664,
    "skew": {
-    "yes_mid": 0.9975,
-    "market_dir": "up",
-    "edge": 99.50000000000001
+    "yes_mid": 0.215,
+    "market_dir": "down",
+    "edge": 57.00000000000001
    },
    "history": {
     "n": 0,
@@ -1083,99 +1048,97 @@
     "l": 0,
     "wr": null,
     "small": true,
-    "direction": "up"
+    "direction": "down"
    },
    "reversal": {
-    "flag": false,
-    "text": "",
-    "why": [],
-    "trigger": null
+    "flag": true,
+    "trigger": "whale_order",
+    "text": "FLIP COMING \u2014 7,782-lot YES order just stacked.",
+    "why": [
+     "7,782-lot YES order just stacked"
+    ]
    },
-   "reversal_flag": false,
-   "reversal_text": "",
-   "reversal_trigger": null,
-   "reversal_why": [],
+   "reversal_flag": true,
+   "reversal_text": "FLIP COMING \u2014 7,782-lot YES order just stacked.",
+   "reversal_trigger": "whale_order",
+   "reversal_why": [
+    "7,782-lot YES order just stacked"
+   ],
    "reversal_technical": {
     "flag": true,
     "reasons": [
-     "unfilled bearish FVG 1,434.01\u20131,435.10 below price, 0.02 away (0.0x/min vol) \u2014 acts as a magnet back the other way"
+     "unfilled bearish FVG 1,431.01\u20131,433.72 above price, 0.11 away (0.0x/min vol) \u2014 acts as a magnet back the other way",
+     "1 bars down with ranges contracting \u2014 the move is stalling"
     ],
-    "level": "watch",
-    "direction": "down",
-    "flip_price": 1434.5525,
-    "eta_min": 0.6081081081080881,
-    "text": "PROJECTED FLIP INCOMING \u2014 the move is UP, the signals point to a flip DOWN: unfilled bearish FVG 1,434.01\u20131,435.10 below price, 0.02 away (0.0x/min vol) \u2014 acts as a magnet back the other way. It would show around 1,434.55 (~1 min at the current rate)."
+    "level": "high",
+    "direction": "up",
+    "flip_price": 1432.365,
+    "eta_min": 1.0196531791907597,
+    "text": "PROJECTED FLIP INCOMING \u2014 the move is DOWN, the signals point to a flip UP: unfilled bearish FVG 1,431.01\u20131,433.72 above price, 0.11 away (0.0x/min vol) \u2014 acts as a magnet back the other way; 1 bars down with ranges contracting \u2014 the move is stalling. It would show around 1,432.37 (~1 min at the current rate)."
    },
    "drivers": [
-    "gap $9.33 = 3.0x per-minute vol and 219% of the 3-min noise band",
-    "price action 3\u20130 UP (agrees with the gap)",
-    "RSI 64 (hot)",
-    "momentum +2.78/3m, +9.33/15m",
+    "gap $3.08 = 1.1x per-minute vol and 36% of the 13-min noise band",
+    "price action 2\u20131 UP (does not confirm the gap)",
+    "RSI 52 (neutral)",
+    "momentum -4.33/3m, +1.47/15m",
     "Fear & Greed 8 (Extreme Fear), -1 vs yesterday \u2014 an extreme reading, contrarian tilt UP"
    ],
    "gate_k": 1.15,
-   "quote_age": 0.1277482509613037,
-   "bars_note": "21 live 1-min bars this session",
-   "close_time": "2026-12-06T14:45:00Z",
-   "secs_left": 151.67878460884094,
-   "phase": "called",
+   "quote_age": 0.13844895362854004,
+   "bars_note": "25 live 1-min bars this session",
+   "close_time": "2026-12-06T15:00:00Z",
+   "secs_left": 801.8955774307251,
+   "phase": "lean",
    "expected": {
-    "dir": "UP",
-    "text": "Expected: UP \u2014 FIRM \u2014 spot is UP of the line by 3.0x per-minute vol; price action leans UP; 3-min momentum +2.78 \u2014 buy YES at 100\u00a2",
+    "dir": "DOWN",
+    "text": "Expected: DOWN \u2014 thin \u2014 spot is DOWN of the line by 1.1x per-minute vol; price action leans UP; 3-min momentum -4.33 \u2014 buy NO at 79\u00a2",
     "votes": {
-     "up": 7.482506353010339,
-     "down": 0.9
+     "up": 3.4000000000000004,
+     "down": 3.665160898068832
     },
     "why": [
-     "spot is UP of the line by 3.0x per-minute vol",
+     "spot is DOWN of the line by 1.1x per-minute vol",
      "price action leans UP",
-     "3-min momentum +2.78",
-     "unfilled FVG 0.0x vol DOWN of spot (magnet)",
+     "3-min momentum -4.33",
+     "unfilled FVG 0.0x vol UP of spot (magnet)",
      "fear & greed 8 (Extreme Fear)",
-     "book is priced UP (YES mid 100\u00a2)",
-     "5-min momentum +0.02",
-     "15-min momentum +9.33",
-     "RSI 64 firm"
+     "book is priced DOWN (YES mid 22\u00a2)",
+     "5-min momentum -3.54",
+     "15-min momentum +1.47"
     ],
     "drivers": [
-     "spot is UP of the line by 3.0x per-minute vol",
+     "spot is DOWN of the line by 1.1x per-minute vol",
      "price action leans UP",
-     "3-min momentum +2.78"
+     "3-min momentum -4.33"
     ],
-    "strength": 0.8926335439427624,
-    "net": 6.582506353010339,
-    "firm": true,
-    "entry_price": 0.998,
-    "entry_cents": 100,
-    "side": "YES"
+    "strength": 0.518765382833766,
+    "net": 0.2651608980688316,
+    "firm": false,
+    "entry_price": 0.79,
+    "entry_cents": 79,
+    "side": "NO"
    },
-   "fired_call": "NO CALL",
-   "fired_mark": 6,
-   "fired_ts": 1796567773.1598396,
-   "fired_price_label": "UP \u2014 YES costs 95\u00a2",
-   "fired_entry_price": 0.949,
-   "fired_reason": "CALL UP \u2014 STRONG \u2014 driven by gap $11.85 = 3.8x per-minute vol and 149% of the 9-min noise band; price action 3\u20130 UP (agrees with the gap); RSI 71 (overbought). Downgraded from a clean read by: RSI 71 is overbought against the move; an unfilled bullish AND bearish gap are both open (chop). PRICED OUT \u2014 costs 95\u00a2 to win 5\u00a2; edge -5.0 pts (90% us vs 95% market). Call stands; don't buy it here.",
-   "fired_drivers": [
-    "gap $11.85 = 3.8x per-minute vol and 149% of the 9-min noise band",
-    "price action 3\u20130 UP (agrees with the gap)",
-    "RSI 71 (overbought)",
-    "momentum +1.45/3m, +15.46/15m",
-    "Fear & Greed 8 (Extreme Fear), -1 vs yesterday \u2014 an extreme reading, contrarian tilt UP"
-   ],
+   "fired_call": null,
+   "fired_mark": null,
+   "fired_ts": null,
+   "fired_price_label": null,
+   "fired_entry_price": null,
+   "fired_reason": null,
+   "fired_drivers": null,
    "live_edge_points": null,
    "win_prob": null,
    "win_prob_model": null,
    "win_prob_market": null,
-   "lean_entry_price": 0.998,
-   "lean_entry_cents": 100,
-   "call_entry_cents": 100,
+   "lean_entry_price": 0.79,
+   "lean_entry_cents": 79,
+   "call_entry_cents": 79,
    "no_edge": true,
-   "no_edge_price": 0.998,
-   "edge_points": -2.8602462817495455,
-   "cand_model_p": 0.9688975371825046,
-   "cand_market_p": 0.9975,
+   "no_edge_price": 0.79,
+   "edge_points": -16.359029288029557,
+   "cand_model_p": 0.6214097071197044,
+   "cand_market_p": 0.785,
    "tradeable": false,
-   "side_ask": 0.998,
+   "side_ask": 0.79,
    "max_call_price": 0.65,
    "min_edge_points": 3.0,
    "fear_greed": {
@@ -1195,47 +1158,47 @@
    "confidence": "UNKNOWN",
    "confidence_label": "NO READ",
    "confidence_note": "not enough data to price the call right now",
-   "elapsed_min": 12.473805793126424,
-   "bars": "21 live 1-min bars this session"
+   "elapsed_min": 1.636971402168274,
+   "bars": "25 live 1-min bars this session"
   },
   "xrp": {
    "label": "XRP",
    "dec": 4,
-   "spot": 0.7744,
+   "spot": 0.7724,
    "spot_source": "Coinbase spot",
-   "spot_age": 1.6927719116210938e-05,
+   "spot_age": 1.8358230590820312e-05,
    "closed": false,
-   "tier": "strong",
-   "tier_label": "STRONG",
+   "tier": "coin_flip",
+   "tier_label": "COIN FLIP",
    "asset": "xrp",
-   "ticker": "KXXRP15M-26DEC060945-45",
-   "target": 0.7678,
-   "gap": 0.006599999999999939,
-   "gap_pct": 0.8522727272727194,
-   "sigma": 0.0015448264915157606,
-   "band": 0.0020867208765645373,
+   "ticker": "KXXRP15M-26DEC061000-00",
+   "target": 0.7738,
+   "gap": -0.0014000000000000679,
+   "gap_pct": -0.18125323666494925,
+   "sigma": 0.0012334234201333027,
+   "band": 0.003832237294389282,
    "nbars": 15,
-   "yes_bid": 0.998,
-   "yes_ask": 0.999,
-   "no_bid": 0.001,
-   "no_ask": 0.002,
-   "spread": 0.0010000000000000009,
-   "no_bid_eff": 0.001,
-   "no_ask_eff": 0.002,
-   "price_label": "UP \u2014 YES costs 100\u00a2",
-   "price_yes": "YES 100\u00a2 / 100\u00a2",
-   "price_no": "NO 0\u00a2 / 0\u00a2",
-   "open_interest": 72080.99,
-   "mins_left": 2.5254074295361835,
-   "call": "UP",
+   "yes_bid": 0.32,
+   "yes_ask": 0.33,
+   "no_bid": 0.67,
+   "no_ask": 0.68,
+   "spread": 0.010000000000000009,
+   "no_bid_eff": 0.67,
+   "no_ask_eff": 0.68,
+   "price_label": "DOWN \u2014 NO costs 68\u00a2",
+   "price_yes": "YES 32\u00a2 / 33\u00a2",
+   "price_no": "NO 67\u00a2 / 68\u00a2",
+   "open_interest": 3680.68,
+   "mins_left": 13.361110432942708,
+   "call": "DOWN",
    "weak": false,
-   "conviction": "strong",
-   "reason": "CALL UP \u2014 STRONG \u2014 driven by gap $0.0066 = 4.3x per-minute vol and 316% of the 3-min noise band; price action 2\u20131 UP (agrees with the gap); RSI 71 (overbought). Downgraded from a clean read by: RSI 71 is overbought against the move; an unfilled bullish AND bearish gap are both open (chop). PRICED OUT \u2014 costs 100\u00a2 to win 0\u00a2; edge -0.2 pts (100% us vs 100% market). Call stands; don't buy it here.",
+   "conviction": "coin_flip",
+   "reason": "CALL DOWN \u2014 COIN FLIP \u2014 driven by gap $0.0014 = 1.1x per-minute vol and 37% of the 13-min noise band; price action 1\u20132 DOWN (agrees with the gap); RSI 56 (neutral). COIN FLIP \u2014 the gap is INSIDE the noise band ($0.0014 vs a $0.0038 band over the 13 min still to run). This is a direction because a call is made every round, not because the read is good. Near 50/50 \u2014 size it that way or skip it. PRICED OUT \u2014 costs 68\u00a2 to win 32\u00a2; edge -5.3 pts (62% us vs 68% market). Call stands; don't buy it here. FLIP COMING \u2014 800-lot YES print (80x median), YES takers 6,628 vs 2,345.",
    "signals": [
     {
      "name": "FVG",
-     "lean": "up",
-     "text": "bullish, 0.7743\u20130.7744, unfilled, price inside it \u2014 leans UP if it holds"
+     "lean": "down",
+     "text": "bearish, 0.7724\u20130.7739, unfilled, price inside it \u2014 leans DOWN if it holds"
     },
     {
      "name": "Sweep",
@@ -1244,83 +1207,59 @@
     },
     {
      "name": "Trend",
-     "lean": "down",
-     "text": "1 bars down, still extending"
+     "lean": "up",
+     "text": "2 bars up, still extending"
     },
     {
      "name": "Momentum",
-     "lean": "up",
-     "text": "+0.0009 over 3m, -0.0006 over 5m, decelerating"
+     "lean": "down",
+     "text": "-0.0022 over 3m, -0.0027 over 5m, accelerating"
     },
     {
      "name": "S/R",
      "lean": null,
-     "text": "round high 0.7763 (+0.0019 away), low 0.7669 (-0.0075 away), target line +0.0066 away (the line is a magnet)"
+     "text": "round high 0.7763 (+0.0039 away), low 0.7713 (-0.0011 away), target line -0.0014 away (the line is a magnet)"
     }
    ],
-   "signal_lean": "up",
-   "gap_dir": "up",
-   "entry_price": 0.999,
-   "breakeven": 1.0,
-   "fee": 0.01,
+   "signal_lean": "down",
+   "gap_dir": "down",
+   "entry_price": 0.68,
+   "breakeven": 0.7000000000000001,
+   "fee": 0.02,
    "fvgs": {
     "bullish": [
      {
       "dir": "bullish",
-      "lo": 0.7681,
-      "hi": 0.76825,
-      "idx": 4,
-      "age_min": 11,
-      "inside": false
-     },
-     {
-      "dir": "bullish",
-      "lo": 0.76775,
-      "hi": 0.7713,
-      "idx": 5,
-      "age_min": 10,
-      "inside": false
-     },
-     {
-      "dir": "bullish",
       "lo": 0.7709,
       "hi": 0.77445,
-      "idx": 6,
-      "age_min": 9,
-      "inside": true
-     },
-     {
-      "dir": "bullish",
-      "lo": 0.7742,
-      "hi": 0.77435,
-      "idx": 14,
-      "age_min": 1,
-      "inside": false
-     },
-     {
-      "dir": "bullish",
-      "lo": 0.77435,
-      "hi": 0.7744,
-      "idx": 15,
-      "age_min": 0,
+      "idx": 2,
+      "age_min": 13,
       "inside": true
      }
     ],
     "bearish": [
      {
       "dir": "bearish",
-      "lo": 0.76775,
-      "hi": 0.7679,
-      "idx": 3,
-      "age_min": 12,
+      "lo": 0.7742,
+      "hi": 0.77495,
+      "idx": 8,
+      "age_min": 7,
       "inside": false
      },
      {
       "dir": "bearish",
-      "lo": 0.7742,
-      "hi": 0.77495,
-      "idx": 12,
-      "age_min": 3,
+      "lo": 0.7735,
+      "hi": 0.7743,
+      "idx": 14,
+      "age_min": 1,
+      "inside": false
+     },
+     {
+      "dir": "bearish",
+      "lo": 0.7724,
+      "hi": 0.7739,
+      "idx": 15,
+      "age_min": 0,
       "inside": true
      }
     ]
@@ -1328,15 +1267,34 @@
    "chop": true,
    "whale_orders": {
     "available": true,
-    "big": [],
+    "big": [
+     {
+      "side": "YES",
+      "price": 0.11,
+      "size": 5027.64,
+      "x_median": 6.186265703633523
+     },
+     {
+      "side": "YES",
+      "price": 0.08,
+      "size": 3820.06,
+      "x_median": 4.700397435739686
+     },
+     {
+      "side": "YES",
+      "price": 0.1,
+      "size": 3469.7,
+      "x_median": 4.269296551045268
+     }
+    ],
     "changes": [
-     "a 22,953-lot YES order appeared at 4\u00a2",
-     "a 7,854-lot YES order appeared at 10\u00a2",
-     "a 2,317-lot YES order appeared at 19\u00a2"
+     "a 8,932-lot YES order appeared at 1\u00a2",
+     "a 2,131-lot YES order appeared at 5\u00a2",
+     "a 2,689-lot YES order appeared at 8\u00a2"
     ],
     "depth": {
-     "yes": 818707.11,
-     "no": 1604.0
+     "yes": 323063.99000000017,
+     "no": 364243.1700000001
     }
    },
    "whale_trades": {
@@ -1344,114 +1302,114 @@
     "n": 200,
     "big": [
      {
-      "size": 6500.0,
-      "side": "NO",
-      "price": 0.995,
+      "size": 800.0,
+      "side": "YES",
+      "price": 0.18,
       "block": false,
-      "ts": 1796568079.0
+      "ts": 1796568391.0
      },
      {
-      "size": 4211.17,
+      "size": 799.0,
       "side": "YES",
-      "price": 0.999,
+      "price": 0.22,
       "block": false,
-      "ts": 1796568102.0
+      "ts": 1796568391.0
      },
      {
-      "size": 3639.82,
+      "size": 400.0,
       "side": "YES",
-      "price": 0.999,
+      "price": 0.26,
       "block": false,
-      "ts": 1796568148.0
+      "ts": 1796568391.0
      }
     ],
-    "yes_vol": 18648.149999999998,
-    "no_vol": 28007.799999999996,
-    "median": 41.06
+    "yes_vol": 6627.7300000000005,
+    "no_vol": 2345.16,
+    "median": 10.0
    },
    "spot_whales": {
     "available": true,
     "n": 200,
     "big": [
      {
-      "size": 14384.7,
-      "price": 0.7747,
-      "dir": "sell",
-      "ts": 1796568049.0,
-      "x_median": 741.407782088673
+      "size": 25000.0,
+      "price": 0.7713,
+      "dir": "buy",
+      "ts": 1796568391.0,
+      "x_median": 82.77008593345928
      },
      {
-      "size": 2431.815,
-      "price": 0.7742,
+      "size": 25000.0,
+      "price": 0.7707,
       "dir": "buy",
-      "ts": 1796568054.0,
-      "x_median": 125.33918438340504
+      "ts": 1796568391.0,
+      "x_median": 82.77008593345928
      },
      {
-      "size": 2098.107907,
-      "price": 0.7744,
+      "size": 15553.706206,
+      "price": 0.7711,
       "dir": "buy",
-      "ts": 1796568050.0,
-      "x_median": 108.13944885271002
+      "ts": 1796568391.0,
+      "x_median": 51.49526397017596
      }
     ],
-    "median": 19.4018735,
-    "buy_vol": 39280.593586,
-    "sell_vol": 16921.981493000003
+    "median": 302.041489,
+    "buy_vol": 252146.8200660003,
+    "sell_vol": 41933.790529
    },
    "flip": {
     "available": true,
     "on_pace": false,
-    "rate": 0.00028333333333333915,
-    "need": -0.006599999999999939,
-    "mins_left": 2.5254074295361835
+    "rate": -0.0007333333333333266,
+    "need": 0.0014000000000000679,
+    "mins_left": 13.361110432942708
    },
    "scalp": {
-    "side": "YES",
-    "price": 0.999,
-    "bid": 0.998,
-    "target": 0.95,
-    "payoff": 1.001001001001001,
+    "side": "NO",
+    "price": 0.68,
+    "bid": 0.67,
+    "target": 0.73,
+    "payoff": 1.4705882352941175,
     "cheap": false,
-    "move_cents": -5,
-    "why": "price action leans UP"
+    "move_cents": 5,
+    "why": "price action leans DOWN"
    },
-   "rsi": 71.29337539432164,
-   "rsi_state": "overbought",
+   "rsi": 56.00522193211457,
+   "rsi_state": "neutral",
    "momentum_multi": {
-    "m3": 0.0008500000000000174,
-    "m5": -0.0005500000000000504,
-    "m15": 0.006800000000000028,
-    "prev3": -0.0018500000000000183,
-    "decelerating": true,
-    "rate_per_min": 0.00028333333333333915
+    "m3": -0.0021999999999999797,
+    "m5": -0.002650000000000041,
+    "m15": 0.0014999999999999458,
+    "prev3": 0.00024999999999997247,
+    "decelerating": false,
+    "rate_per_min": -0.0007333333333333266
    },
    "fvg_distance": {
-    "above": null,
-    "below": {
-     "dir": "bullish",
-     "lo": 0.7742,
-     "hi": 0.77435,
+    "above": {
+     "dir": "bearish",
+     "lo": 0.7735,
+     "hi": 0.7743,
      "idx": 14,
      "age_min": 1,
      "inside": false,
-     "distance": 4.999999999999449e-05
+     "distance": 0.0010999999999999899
     },
+    "below": null,
     "inside": {
      "dir": "bearish",
-     "lo": 0.7742,
-     "hi": 0.77495,
-     "idx": 12,
-     "age_min": 3,
+     "lo": 0.7724,
+     "hi": 0.7739,
+     "idx": 15,
+     "age_min": 0,
      "inside": true,
      "distance": 0.0
     }
    },
-   "dist_vol": 4.272324456013257,
+   "dist_vol": 1.135052227116591,
    "skew": {
-    "yes_mid": 0.9984999999999999,
-    "market_dir": "up",
-    "edge": 99.69999999999999
+    "yes_mid": 0.325,
+    "market_dir": "down",
+    "edge": 35.0
    },
    "history": {
     "n": 0,
@@ -1459,101 +1417,97 @@
     "l": 0,
     "wr": null,
     "small": true,
-    "direction": "up"
+    "direction": "down"
    },
    "reversal": {
-    "flag": false,
-    "text": "",
-    "why": [],
-    "trigger": null
+    "flag": true,
+    "trigger": "whale_trade",
+    "text": "FLIP COMING \u2014 800-lot YES print (80x median), YES takers 6,628 vs 2,345.",
+    "why": [
+     "800-lot YES print (80x median), YES takers 6,628 vs 2,345"
+    ]
    },
-   "reversal_flag": false,
-   "reversal_text": "",
-   "reversal_trigger": null,
-   "reversal_why": [],
+   "reversal_flag": true,
+   "reversal_text": "FLIP COMING \u2014 800-lot YES print (80x median), YES takers 6,628 vs 2,345.",
+   "reversal_trigger": "whale_trade",
+   "reversal_why": [
+    "800-lot YES print (80x median), YES takers 6,628 vs 2,345"
+   ],
    "reversal_technical": {
     "flag": true,
     "reasons": [
-     "RSI 71 \u2014 overbought against an UP move",
-     "momentum decelerating hard (+0.0009 over 3m vs -0.0019 the 3m before)",
-     "unfilled bullish FVG 0.7742\u20130.7743 below price, 0.0000 away (0.0x/min vol) \u2014 acts as a magnet back the other way"
+     "unfilled bearish FVG 0.7735\u20130.7743 above price, 0.0011 away (0.9x/min vol) \u2014 acts as a magnet back the other way"
     ],
-    "level": "high",
-    "direction": "down",
-    "flip_price": 0.774275,
-    "eta_min": 0.4411764705879817,
-    "text": "PROJECTED FLIP INCOMING \u2014 the move is UP, the signals point to a flip DOWN: RSI 71 \u2014 overbought against an UP move; momentum decelerating hard (+0.0009 over 3m vs -0.0019 the 3m before); unfilled bullish FVG 0.7742\u20130.7743 below price, 0.0000 away (0.0x/min vol) \u2014 acts as a magnet back the other way. It would show around 0.7743 (~0 min at the current rate)."
+    "level": "watch",
+    "direction": "up",
+    "flip_price": 0.7739,
+    "eta_min": 2.045454545454642,
+    "text": "PROJECTED FLIP INCOMING \u2014 the move is DOWN, the signals point to a flip UP: unfilled bearish FVG 0.7735\u20130.7743 above price, 0.0011 away (0.9x/min vol) \u2014 acts as a magnet back the other way. It would show around 0.7739 (~2 min at the current rate)."
    },
    "drivers": [
-    "gap $0.0066 = 4.3x per-minute vol and 316% of the 3-min noise band",
-    "price action 2\u20131 UP (agrees with the gap)",
-    "RSI 71 (overbought)",
-    "momentum +0.0009/3m, +0.0068/15m",
+    "gap $0.0014 = 1.1x per-minute vol and 37% of the 13-min noise band",
+    "price action 1\u20132 DOWN (agrees with the gap)",
+    "RSI 56 (neutral)",
+    "momentum -0.0022/3m, +0.0015/15m",
     "Fear & Greed 8 (Extreme Fear), -1 vs yesterday \u2014 an extreme reading, contrarian tilt UP"
    ],
    "gate_k": 1.15,
-   "quote_age": 0.12415552139282227,
-   "bars_note": "21 live 1-min bars this session",
-   "close_time": "2026-12-06T14:45:00Z",
-   "secs_left": 151.52444577217102,
-   "phase": "called",
+   "quote_age": 0.12139487266540527,
+   "bars_note": "25 live 1-min bars this session",
+   "close_time": "2026-12-06T15:00:00Z",
+   "secs_left": 801.6666259765625,
+   "phase": "lean",
    "expected": {
-    "dir": "UP",
-    "text": "Expected: UP \u2014 FIRM \u2014 spot is UP of the line by 4.3x per-minute vol; price action leans UP; 3-min momentum +0.0009 \u2014 buy YES at 100\u00a2",
+    "dir": "DOWN",
+    "text": "Expected: DOWN \u2014 FIRM \u2014 spot is DOWN of the line by 1.1x per-minute vol; price action leans DOWN; 3-min momentum -0.0022 \u2014 buy NO at 68\u00a2",
     "votes": {
-     "up": 6.6000000000000005,
-     "down": 2.2
+     "up": 2.6,
+     "down": 4.867526113558296
     },
     "why": [
-     "spot is UP of the line by 4.3x per-minute vol",
-     "price action leans UP",
-     "3-min momentum +0.0009",
-     "unfilled FVG 0.0x vol DOWN of spot (magnet)",
-     "RSI 71 overbought",
+     "spot is DOWN of the line by 1.1x per-minute vol",
+     "price action leans DOWN",
+     "3-min momentum -0.0022",
+     "unfilled FVG 0.9x vol UP of spot (magnet)",
      "fear & greed 8 (Extreme Fear)",
-     "book is priced UP (YES mid 100\u00a2)",
-     "5-min momentum -0.0006",
-     "15-min momentum +0.0068"
+     "book is priced DOWN (YES mid 32\u00a2)",
+     "5-min momentum -0.0027",
+     "15-min momentum +0.0015",
+     "RSI 56 firm"
     ],
     "drivers": [
-     "spot is UP of the line by 4.3x per-minute vol",
-     "price action leans UP",
-     "3-min momentum +0.0009"
+     "spot is DOWN of the line by 1.1x per-minute vol",
+     "price action leans DOWN",
+     "3-min momentum -0.0022"
     ],
-    "strength": 0.75,
-    "net": 4.4,
+    "strength": 0.6518257907020437,
+    "net": 2.267526113558296,
     "firm": true,
-    "entry_price": 0.999,
-    "entry_cents": 100,
-    "side": "YES"
+    "entry_price": 0.68,
+    "entry_cents": 68,
+    "side": "NO"
    },
-   "fired_call": "NO CALL",
-   "fired_mark": 6,
-   "fired_ts": 1796567773.3292499,
-   "fired_price_label": "UP \u2014 YES costs 98\u00a2",
-   "fired_entry_price": 0.98,
-   "fired_reason": "CALL UP \u2014 STRONG \u2014 driven by gap $0.0085 = 5.3x per-minute vol and 212% of the 9-min noise band; price action 2\u20131 UP (agrees with the gap); RSI 70 (overbought). Downgraded from a clean read by: RSI 70 is overbought against the move; an unfilled bullish AND bearish gap are both open (chop). PRICED OUT \u2014 costs 98\u00a2 to win 2\u00a2; edge -1.5 pts (96% us vs 98% market). Call stands; don't buy it here. FLIP COMING \u2014 476-lot NO print (68x median), NO takers 4,017 vs 795.",
-   "fired_drivers": [
-    "gap $0.0085 = 5.3x per-minute vol and 212% of the 9-min noise band",
-    "price action 2\u20131 UP (agrees with the gap)",
-    "RSI 70 (overbought)",
-    "momentum +0.0018/3m, +0.0069/15m",
-    "Fear & Greed 8 (Extreme Fear), -1 vs yesterday \u2014 an extreme reading, contrarian tilt UP"
-   ],
+   "fired_call": null,
+   "fired_mark": null,
+   "fired_ts": null,
+   "fired_price_label": null,
+   "fired_entry_price": null,
+   "fired_reason": null,
+   "fired_drivers": null,
    "live_edge_points": null,
    "win_prob": null,
    "win_prob_model": null,
    "win_prob_market": null,
-   "lean_entry_price": 0.999,
-   "lean_entry_cents": 100,
-   "call_entry_cents": 100,
+   "lean_entry_price": 0.68,
+   "lean_entry_cents": 68,
+   "call_entry_cents": 68,
    "no_edge": true,
-   "no_edge_price": 0.999,
-   "edge_points": -0.2089459763939816,
-   "cand_model_p": 0.9964105402360601,
-   "cand_market_p": 0.9984999999999999,
+   "no_edge_price": 0.68,
+   "edge_points": -5.308141979875769,
+   "cand_model_p": 0.6219185802012424,
+   "cand_market_p": 0.675,
    "tradeable": false,
-   "side_ask": 0.999,
+   "side_ask": 0.68,
    "max_call_price": 0.65,
    "min_edge_points": 3.0,
    "fear_greed": {
@@ -1573,47 +1527,47 @@
    "confidence": "UNKNOWN",
    "confidence_label": "NO READ",
    "confidence_note": "not enough data to price the call right now",
-   "elapsed_min": 12.47623478571574,
-   "bars": "21 live 1-min bars this session"
+   "elapsed_min": 1.6405985156695049,
+   "bars": "25 live 1-min bars this session"
   },
   "doge": {
    "label": "DOGE",
    "dec": 5,
-   "spot": 0.048495,
+   "spot": 0.048385,
    "spot_source": "Coinbase spot",
-   "spot_age": 3.314018249511719e-05,
+   "spot_age": 1.7642974853515625e-05,
    "closed": false,
-   "tier": "strong",
-   "tier_label": "STRONG",
+   "tier": "coin_flip",
+   "tier_label": "COIN FLIP",
    "asset": "doge",
-   "ticker": "KXDOGE15M-26DEC060945-45",
-   "target": 0.048109,
-   "gap": 0.0003860000000000044,
-   "gap_pct": 0.7959583462212689,
-   "sigma": 0.00010143744651535565,
-   "band": 0.0001369530908167899,
+   "ticker": "KXDOGE15M-26DEC061000-00",
+   "target": 0.048479,
+   "gap": -9.40000000000038e-05,
+   "gap_pct": -0.19427508525370218,
+   "sigma": 9.701317207243389e-05,
+   "band": 0.0003013824894115617,
    "nbars": 15,
-   "yes_bid": 0.998,
-   "yes_ask": 0.999,
-   "no_bid": 0.001,
-   "no_ask": 0.002,
-   "spread": 0.0010000000000000009,
-   "no_bid_eff": 0.001,
-   "no_ask_eff": 0.002,
-   "price_label": "UP \u2014 YES costs 100\u00a2",
-   "price_yes": "YES 100\u00a2 / 100\u00a2",
-   "price_no": "NO 0\u00a2 / 0\u00a2",
-   "open_interest": 36795.02,
-   "mins_left": 2.5229532798131307,
-   "call": "UP",
+   "yes_bid": 0.44,
+   "yes_ask": 0.45,
+   "no_bid": 0.55,
+   "no_ask": 0.56,
+   "spread": 0.010000000000000009,
+   "no_bid_eff": 0.55,
+   "no_ask_eff": 0.56,
+   "price_label": "DOWN \u2014 NO costs 56\u00a2",
+   "price_yes": "YES 44\u00a2 / 45\u00a2",
+   "price_no": "NO 55\u00a2 / 56\u00a2",
+   "open_interest": 4844.15,
+   "mins_left": 13.35785638888677,
+   "call": "DOWN",
    "weak": false,
-   "conviction": "strong",
-   "reason": "CALL UP \u2014 STRONG \u2014 driven by gap $0.00039 = 3.8x per-minute vol and 282% of the 3-min noise band; price action 2\u20131 UP (agrees with the gap); RSI 69 (hot). Downgraded from a clean read by: an unfilled bullish AND bearish gap are both open (chop). PRICED OUT \u2014 costs 100\u00a2 to win 0\u00a2; edge -0.7 pts (99% us vs 100% market). Call stands; don't buy it here.",
+   "conviction": "coin_flip",
+   "reason": "CALL DOWN \u2014 COIN FLIP \u2014 driven by gap $0.00009 = 1.0x per-minute vol and 31% of the 13-min noise band; price action 1\u20132 DOWN (agrees with the gap); RSI 56 (neutral). COIN FLIP \u2014 the gap is INSIDE the noise band ($0.00009 vs a $0.00030 band over the 13 min still to run). This is a direction because a call is made every round, not because the read is good. Near 50/50 \u2014 size it that way or skip it. BUY \u2014 56\u00a2 to win 44\u00a2, edge +5.0 pts (60% us vs 55% market). FLIP COMING \u2014 1,873-lot YES order just stacked.",
    "signals": [
     {
      "name": "FVG",
      "lean": "up",
-     "text": "bullish, 0.04842\u20130.04850, unfilled, price inside it \u2014 leans UP if it holds"
+     "text": "bearish, 0.04844\u20130.04845, unfilled, price below it \u2014 magnet pulls UP"
     },
     {
      "name": "Sweep",
@@ -1627,69 +1581,53 @@
     },
     {
      "name": "Momentum",
-     "lean": "up",
-     "text": "+0.00011 over 3m, -0.00007 over 5m, decelerating"
+     "lean": "down",
+     "text": "-0.00014 over 3m, -0.00012 over 5m, accelerating"
     },
     {
      "name": "S/R",
      "lean": null,
-     "text": "round high 0.04869 (+0.00019 away), low 0.04804 (-0.00045 away), target line +0.00039 away (the line is a magnet)"
+     "text": "round high 0.04869 (+0.00030 away), low 0.04831 (-0.00007 away), target line -0.00009 away (the line is a magnet)"
     }
    ],
-   "signal_lean": "up",
-   "gap_dir": "up",
-   "entry_price": 0.999,
-   "breakeven": 1.0,
-   "fee": 0.01,
+   "signal_lean": "down",
+   "gap_dir": "down",
+   "entry_price": 0.56,
+   "breakeven": 0.5800000000000001,
+   "fee": 0.02,
    "fvgs": {
     "bullish": [
      {
       "dir": "bullish",
-      "lo": 0.04802,
-      "hi": 0.048085,
-      "idx": 2,
-      "age_min": 13,
-      "inside": false
-     },
-     {
-      "dir": "bullish",
-      "lo": 0.04812,
-      "hi": 0.04831,
-      "idx": 5,
-      "age_min": 10,
-      "inside": false
-     },
-     {
-      "dir": "bullish",
       "lo": 0.04824,
       "hi": 0.048395,
+      "idx": 2,
+      "age_min": 13,
+      "inside": true
+     },
+     {
+      "dir": "bullish",
+      "lo": 0.04844,
+      "hi": 0.048535,
+      "idx": 4,
+      "age_min": 11,
+      "inside": false
+     },
+     {
+      "dir": "bullish",
+      "lo": 0.048545,
+      "hi": 0.04857,
       "idx": 6,
       "age_min": 9,
       "inside": false
      },
      {
       "dir": "bullish",
-      "lo": 0.04844,
-      "hi": 0.048535,
-      "idx": 8,
-      "age_min": 7,
-      "inside": true
-     },
-     {
-      "dir": "bullish",
-      "lo": 0.048545,
-      "hi": 0.04857,
-      "idx": 10,
-      "age_min": 5,
-      "inside": false
-     },
-     {
-      "dir": "bullish",
       "lo": 0.04842,
       "hi": 0.048495,
-      "idx": 15,
-      "age_min": 0,
-      "inside": true
+      "idx": 11,
+      "age_min": 4,
+      "inside": false
      }
     ],
     "bearish": [
@@ -1697,25 +1635,49 @@
       "dir": "bearish",
       "lo": 0.04855,
       "hi": 0.048645,
-      "idx": 11,
-      "age_min": 4,
+      "idx": 7,
+      "age_min": 8,
       "inside": false
      },
      {
       "dir": "bearish",
       "lo": 0.048465,
       "hi": 0.04857,
-      "idx": 12,
-      "age_min": 3,
-      "inside": true
+      "idx": 8,
+      "age_min": 7,
+      "inside": false
      },
      {
       "dir": "bearish",
       "lo": 0.04842,
       "hi": 0.04855,
+      "idx": 9,
+      "age_min": 6,
+      "inside": false
+     },
+     {
+      "dir": "bearish",
+      "lo": 0.048485,
+      "hi": 0.048495,
       "idx": 13,
       "age_min": 2,
-      "inside": true
+      "inside": false
+     },
+     {
+      "dir": "bearish",
+      "lo": 0.048465,
+      "hi": 0.048495,
+      "idx": 14,
+      "age_min": 1,
+      "inside": false
+     },
+     {
+      "dir": "bearish",
+      "lo": 0.04844,
+      "hi": 0.04845,
+      "idx": 15,
+      "age_min": 0,
+      "inside": false
      }
     ]
    },
@@ -1724,32 +1686,26 @@
     "available": true,
     "big": [
      {
-      "side": "YES",
-      "price": 0.98,
-      "size": 3985.26,
-      "x_median": 13.2842
+      "side": "NO",
+      "price": 0.51,
+      "size": 1903.0,
+      "x_median": 5.101876675603217
      },
      {
-      "side": "YES",
-      "price": 0.97,
-      "size": 2728.0,
-      "x_median": 9.093333333333334
-     },
-     {
-      "side": "YES",
-      "price": 0.977,
-      "size": 1540.0,
-      "x_median": 5.133333333333334
+      "side": "NO",
+      "price": 0.58,
+      "size": 1414.0,
+      "x_median": 3.7908847184986594
      }
     ],
     "changes": [
-     "a 22,395-lot YES order appeared at 4\u00a2",
-     "a 6,131-lot YES order appeared at 10\u00a2",
-     "a 2,206-lot YES order appeared at 19\u00a2"
+     "a 700-lot YES order appeared at 8\u00a2",
+     "a 1,873-lot YES order appeared at 18\u00a2",
+     "a 739-lot YES order appeared at 36\u00a2"
     ],
     "depth": {
-     "yes": 653078.16,
-     "no": 12252.5
+     "yes": 170283.7500000001,
+     "no": 159892.5900000001
     }
    },
    "whale_trades": {
@@ -1757,122 +1713,114 @@
     "n": 200,
     "big": [
      {
-      "size": 825.73,
+      "size": 331.65,
       "side": "YES",
-      "price": 0.999,
+      "price": 0.29,
       "block": false,
-      "ts": 1796568085.0
+      "ts": 1796568391.0
      },
      {
-      "size": 750.0,
+      "size": 225.2,
       "side": "YES",
-      "price": 0.997,
+      "price": 0.44,
       "block": false,
-      "ts": 1796568085.0
+      "ts": 1796568327.0
      },
      {
-      "size": 540.0,
+      "size": 187.31,
       "side": "YES",
-      "price": 0.999,
+      "price": 0.25,
       "block": false,
-      "ts": 1796568136.0
+      "ts": 1796568390.0
      }
     ],
-    "yes_vol": 6486.99,
-    "no_vol": 7242.590000000002,
-    "median": 18.0
+    "yes_vol": 3450.8900000000003,
+    "no_vol": 1725.2699999999998,
+    "median": 12.17
    },
    "spot_whales": {
     "available": true,
-    "n": 155,
+    "n": 126,
     "big": [
      {
-      "size": 515826.4,
-      "price": 0.04847,
+      "size": 48000.0,
+      "price": 0.04841,
       "dir": "buy",
-      "ts": 1796568059.0,
-      "x_median": 336.87722048066877
+      "ts": 1796568391.0,
+      "x_median": 103.76134889753567
      },
      {
-      "size": 515770.4,
+      "size": 29087.1,
+      "price": 0.04835,
+      "dir": "buy",
+      "ts": 1796568391.0,
+      "x_median": 62.87743190661478
+     },
+     {
+      "size": 12824.3,
       "price": 0.04848,
       "dir": "buy",
-      "ts": 1796568059.0,
-      "x_median": 336.8406478578892
-     },
-     {
-      "size": 515464.9,
-      "price": 0.0485,
-      "dir": "buy",
-      "ts": 1796568059.0,
-      "x_median": 336.641131138976
+      "ts": 1796568236.0,
+      "x_median": 27.722222222222218
      }
     ],
-    "median": 1531.2,
-    "buy_vol": 4213585.6,
-    "sell_vol": 385027.60000000003
+    "median": 462.6,
+    "buy_vol": 313744.50000000006,
+    "sell_vol": 66098.30000000002
    },
    "flip": {
     "available": true,
     "on_pace": false,
-    "rate": 3.500000000000031e-05,
-    "need": -0.0003860000000000044,
-    "mins_left": 2.5229532798131307
+    "rate": -4.500000000000106e-05,
+    "need": 9.40000000000038e-05,
+    "mins_left": 13.35785638888677
    },
    "scalp": {
-    "side": "YES",
-    "price": 0.999,
-    "bid": 0.998,
-    "target": 0.95,
-    "payoff": 1.001001001001001,
+    "side": "NO",
+    "price": 0.56,
+    "bid": 0.55,
+    "target": 0.61,
+    "payoff": 1.7857142857142856,
     "cheap": false,
-    "move_cents": -5,
-    "why": "price action leans UP"
+    "move_cents": 5,
+    "why": "price action leans DOWN"
    },
-   "rsi": 69.28024502297117,
-   "rsi_state": "hot",
+   "rsi": 56.137368242094446,
+   "rsi_state": "neutral",
    "momentum_multi": {
-    "m3": 0.00010500000000000093,
-    "m5": -7.499999999999868e-05,
-    "m15": 0.00048500000000000626,
-    "prev3": -0.0002549999999999983,
-    "decelerating": true,
-    "rate_per_min": 3.500000000000031e-05
+    "m3": -0.00013500000000000317,
+    "m5": -0.00012000000000000205,
+    "m15": 0.0001449999999999993,
+    "prev3": 0.00010000000000000286,
+    "decelerating": false,
+    "rate_per_min": -4.500000000000106e-05
    },
    "fvg_distance": {
     "above": {
      "dir": "bullish",
-     "lo": 0.048545,
-     "hi": 0.04857,
-     "idx": 10,
-     "age_min": 5,
+     "lo": 0.04842,
+     "hi": 0.048495,
+     "idx": 11,
+     "age_min": 4,
      "inside": false,
-     "distance": 4.999999999999449e-05
+     "distance": 3.500000000000031e-05
     },
-    "below": {
+    "below": null,
+    "inside": {
      "dir": "bullish",
      "lo": 0.04824,
      "hi": 0.048395,
-     "idx": 6,
-     "age_min": 9,
-     "inside": false,
-     "distance": 0.00010000000000000286
-    },
-    "inside": {
-     "dir": "bearish",
-     "lo": 0.04842,
-     "hi": 0.04855,
-     "idx": 13,
-     "age_min": 2,
+     "idx": 2,
+     "age_min": 13,
      "inside": true,
      "distance": 0.0
     }
    },
-   "dist_vol": 3.8053008357379294,
+   "dist_vol": 0.9689405880865298,
    "skew": {
-    "yes_mid": 0.9984999999999999,
-    "market_dir": "up",
-    "edge": 99.69999999999999
+    "yes_mid": 0.445,
+    "market_dir": "down",
+    "edge": 10.999999999999998
    },
    "history": {
     "n": 0,
@@ -1880,100 +1828,97 @@
     "l": 0,
     "wr": null,
     "small": true,
-    "direction": "up"
+    "direction": "down"
    },
    "reversal": {
-    "flag": false,
-    "text": "",
-    "why": [],
-    "trigger": null
+    "flag": true,
+    "trigger": "whale_order",
+    "text": "FLIP COMING \u2014 1,873-lot YES order just stacked.",
+    "why": [
+     "1,873-lot YES order just stacked"
+    ]
    },
-   "reversal_flag": false,
-   "reversal_text": "",
-   "reversal_trigger": null,
-   "reversal_why": [],
+   "reversal_flag": true,
+   "reversal_text": "FLIP COMING \u2014 1,873-lot YES order just stacked.",
+   "reversal_trigger": "whale_order",
+   "reversal_why": [
+    "1,873-lot YES order just stacked"
+   ],
    "reversal_technical": {
     "flag": true,
     "reasons": [
-     "momentum decelerating hard (+0.00011 over 3m vs -0.00025 the 3m before)",
-     "unfilled bullish FVG 0.04824\u20130.04840 below price, 0.00010 away (1.0x/min vol) \u2014 acts as a magnet back the other way"
+     "unfilled bullish FVG 0.04842\u20130.04850 above price, 0.00004 away (0.4x/min vol) \u2014 acts as a magnet back the other way"
     ],
-    "level": "high",
-    "direction": "down",
-    "flip_price": 0.0483175,
-    "eta_min": 5.071428571428642,
-    "text": "PROJECTED FLIP INCOMING \u2014 the move is UP, the signals point to a flip DOWN: momentum decelerating hard (+0.00011 over 3m vs -0.00025 the 3m before); unfilled bullish FVG 0.04824\u20130.04840 below price, 0.00010 away (1.0x/min vol) \u2014 acts as a magnet back the other way. It would show around 0.04832 (~5 min at the current rate)."
+    "level": "watch",
+    "direction": "up",
+    "flip_price": 0.0484575,
+    "eta_min": 1.6111111111111425,
+    "text": "PROJECTED FLIP INCOMING \u2014 the move is DOWN, the signals point to a flip UP: unfilled bullish FVG 0.04842\u20130.04850 above price, 0.00004 away (0.4x/min vol) \u2014 acts as a magnet back the other way. It would show around 0.04846 (~2 min at the current rate)."
    },
    "drivers": [
-    "gap $0.00039 = 3.8x per-minute vol and 282% of the 3-min noise band",
-    "price action 2\u20131 UP (agrees with the gap)",
-    "RSI 69 (hot)",
-    "momentum +0.00011/3m, +0.00049/15m",
+    "gap $0.00009 = 1.0x per-minute vol and 31% of the 13-min noise band",
+    "price action 1\u20132 DOWN (agrees with the gap)",
+    "RSI 56 (neutral)",
+    "momentum -0.00014/3m, +0.00014/15m",
     "Fear & Greed 8 (Extreme Fear), -1 vs yesterday \u2014 an extreme reading, contrarian tilt UP"
    ],
    "gate_k": 1.15,
-   "quote_age": 0.14104795455932617,
-   "bars_note": "21 live 1-min bars this session",
-   "close_time": "2026-12-06T14:45:00Z",
-   "secs_left": 151.37719678878784,
-   "phase": "called",
+   "quote_age": 0.1457505226135254,
+   "bars_note": "25 live 1-min bars this session",
+   "close_time": "2026-12-06T15:00:00Z",
+   "secs_left": 801.4713833332062,
+   "phase": "lean",
    "expected": {
-    "dir": "UP",
-    "text": "Expected: UP \u2014 FIRM \u2014 spot is UP of the line by 3.8x per-minute vol; price action leans UP; 3-min momentum +0.00011 \u2014 buy YES at 100\u00a2",
+    "dir": "DOWN",
+    "text": "Expected: DOWN \u2014 FIRM \u2014 spot is DOWN of the line by 1.0x per-minute vol; price action leans DOWN; 3-min momentum -0.00014 \u2014 buy NO at 56\u00a2",
     "votes": {
-     "up": 7.900000000000001,
-     "down": 0.5
+     "up": 2.6,
+     "down": 4.784470294043264
     },
     "why": [
-     "spot is UP of the line by 3.8x per-minute vol",
-     "price action leans UP",
-     "3-min momentum +0.00011",
-     "unfilled FVG 0.5x vol UP of spot (magnet)",
+     "spot is DOWN of the line by 1.0x per-minute vol",
+     "price action leans DOWN",
+     "3-min momentum -0.00014",
+     "unfilled FVG 0.4x vol UP of spot (magnet)",
      "fear & greed 8 (Extreme Fear)",
-     "book is priced UP (YES mid 100\u00a2)",
-     "5-min momentum -0.00007",
-     "15-min momentum +0.00049",
-     "RSI 69 firm"
+     "book is priced DOWN (YES mid 44\u00a2)",
+     "5-min momentum -0.00012",
+     "15-min momentum +0.00014",
+     "RSI 56 firm"
     ],
     "drivers": [
-     "spot is UP of the line by 3.8x per-minute vol",
-     "price action leans UP",
-     "3-min momentum +0.00011"
+     "spot is DOWN of the line by 1.0x per-minute vol",
+     "price action leans DOWN",
+     "3-min momentum -0.00014"
     ],
-    "strength": 0.9404761904761904,
-    "net": 7.400000000000001,
+    "strength": 0.6479097489095041,
+    "net": 2.184470294043264,
     "firm": true,
-    "entry_price": 0.999,
-    "entry_cents": 100,
-    "side": "YES"
+    "entry_price": 0.56,
+    "entry_cents": 56,
+    "side": "NO"
    },
-   "fired_call": "NO CALL",
-   "fired_mark": 6,
-   "fired_ts": 1796567773.5530968,
-   "fired_price_label": "UP \u2014 YES costs 98\u00a2",
-   "fired_entry_price": 0.976,
-   "fired_reason": "CALL UP \u2014 STRONG \u2014 driven by gap $0.00056 = 5.9x per-minute vol and 235% of the 9-min noise band; price action 2\u20131 UP (agrees with the gap); RSI 78 (overbought). Downgraded from a clean read by: RSI 78 is overbought against the move; an unfilled bullish AND bearish gap are both open (chop). PRICED OUT \u2014 costs 98\u00a2 to win 2\u00a2; edge +0.3 pts (98% us vs 97% market). Call stands; don't buy it here.",
-   "fired_drivers": [
-    "gap $0.00056 = 5.9x per-minute vol and 235% of the 9-min noise band",
-    "price action 2\u20131 UP (agrees with the gap)",
-    "RSI 78 (overbought)",
-    "momentum +0.00027/3m, +0.00069/15m",
-    "Fear & Greed 8 (Extreme Fear), -1 vs yesterday \u2014 an extreme reading, contrarian tilt UP"
-   ],
+   "fired_call": null,
+   "fired_mark": null,
+   "fired_ts": null,
+   "fired_price_label": null,
+   "fired_entry_price": null,
+   "fired_reason": null,
+   "fired_drivers": null,
    "live_edge_points": null,
    "win_prob": null,
    "win_prob_model": null,
    "win_prob_market": null,
-   "lean_entry_price": 0.999,
-   "lean_entry_cents": 100,
-   "call_entry_cents": 100,
-   "no_edge": true,
-   "no_edge_price": 0.999,
-   "edge_points": -0.6794086140589295,
-   "cand_model_p": 0.9917059138594106,
-   "cand_market_p": 0.9984999999999999,
-   "tradeable": false,
-   "side_ask": 0.999,
+   "lean_entry_price": 0.56,
+   "lean_entry_cents": 56,
+   "call_entry_cents": 56,
+   "no_edge": false,
+   "no_edge_price": null,
+   "edge_points": 4.953826195862776,
+   "cand_model_p": 0.6045382619586277,
+   "cand_market_p": 0.5549999999999999,
+   "tradeable": true,
+   "side_ask": 0.56,
    "max_call_price": 0.65,
    "min_edge_points": 3.0,
    "fear_greed": {
@@ -1993,8 +1938,8 @@
    "confidence": "UNKNOWN",
    "confidence_label": "NO READ",
    "confidence_note": "not enough data to price the call right now",
-   "elapsed_min": 12.47897412776947,
-   "bars": "21 live 1-min bars this session"
+   "elapsed_min": 1.6441588481267293,
+   "bars": "25 live 1-min bars this session"
   }
  },
  "record": {
@@ -2264,12 +2209,12 @@
    "threshold": 30,
    "beats_breakeven": false,
    "scalp": {
-    "n": 1,
-    "w": 0,
+    "n": 2,
+    "w": 1,
     "l": 1,
-    "wr": 0.0,
-    "avg_price": 0.25,
-    "roi": -1.08
+    "wr": 0.5,
+    "avg_price": 0.612,
+    "roi": -0.20751633986928106
    },
    "line": "BTC: no settled calls yet (2 no-calls)",
    "streak": 0
@@ -2333,12 +2278,12 @@
    "threshold": 30,
    "beats_breakeven": false,
    "scalp": {
-    "n": 1,
-    "w": 1,
+    "n": 2,
+    "w": 2,
     "l": 0,
     "wr": 1.0,
-    "avg_price": 0.85,
-    "roi": 0.1647058823529412
+    "avg_price": 0.9165,
+    "roi": 0.08019639934533554
    },
    "line": "SOL: no settled calls yet (2 no-calls)",
    "streak": 0
@@ -2402,12 +2347,12 @@
    "threshold": 30,
    "beats_breakeven": false,
    "scalp": {
-    "n": 1,
-    "w": 0,
+    "n": 2,
+    "w": 1,
     "l": 1,
-    "wr": 0.0,
-    "avg_price": 0.27,
-    "roi": -1.0740740740740742
+    "wr": 0.5,
+    "avg_price": 0.6094999999999999,
+    "roi": -0.20426579163248557
    },
    "line": "ETH: no settled calls yet (2 no-calls)",
    "streak": 0
@@ -2471,12 +2416,12 @@
    "threshold": 30,
    "beats_breakeven": false,
    "scalp": {
-    "n": 1,
-    "w": 1,
+    "n": 2,
+    "w": 2,
     "l": 0,
     "wr": 1.0,
-    "avg_price": 0.87,
-    "roi": 0.13793103448275862
+    "avg_price": 0.925,
+    "roi": 0.07027027027027022
    },
    "line": "XRP: no settled calls yet (2 no-calls)",
    "streak": 0
@@ -2540,12 +2485,12 @@
    "threshold": 30,
    "beats_breakeven": false,
    "scalp": {
-    "n": 1,
-    "w": 0,
+    "n": 2,
+    "w": 1,
     "l": 1,
-    "wr": 0.0,
-    "avg_price": 0.47,
-    "roi": -1.0425531914893618
+    "wr": 0.5,
+    "avg_price": 0.723,
+    "roi": -0.32918395573997233
    },
    "line": "DOGE: no settled calls yet (2 no-calls)",
    "streak": 0
@@ -2609,12 +2554,12 @@
    "threshold": 30,
    "beats_breakeven": false,
    "scalp": {
-    "n": 5,
-    "w": 2,
+    "n": 10,
+    "w": 7,
     "l": 3,
-    "wr": 0.4,
-    "avg_price": 0.542,
-    "roi": -0.2915129151291513
+    "wr": 0.7,
+    "avg_price": 0.7571999999999999,
+    "roi": -0.09270998415213937
    },
    "line": "ALL ASSETS: no settled calls yet (10 no-calls)"
   }
@@ -2640,7 +2585,7 @@
    "price_label": "UP \u2014 YES costs 98\u00a2",
    "price_yes": "YES 97\u00a2 / 98\u00a2",
    "price_no": "NO 2\u00a2 / 3\u00a2",
-   "result": null,
+   "result": "yes",
    "correct": null,
    "ts": 1796567773.5530968,
    "entry_price": 0.976,
@@ -2660,8 +2605,8 @@
    "price_label": "SCALP YES \u2014 costs 98\u00a2, target 95\u00a2 (pays 1.0x if it settles)",
    "price_yes": "YES 97\u00a2 / 98\u00a2",
    "price_no": "NO 2\u00a2 / 3\u00a2",
-   "result": null,
-   "correct": null,
+   "result": "yes",
+   "correct": true,
    "ts": 1796567773.5530968,
    "entry_price": 0.976,
    "is_scalp": true,
@@ -2680,7 +2625,7 @@
    "price_label": "UP \u2014 YES costs 98\u00a2",
    "price_yes": "YES 98\u00a2 / 98\u00a2",
    "price_no": "NO 2\u00a2 / 2\u00a2",
-   "result": null,
+   "result": "yes",
    "correct": null,
    "ts": 1796567773.3292499,
    "entry_price": 0.98,
@@ -2700,8 +2645,8 @@
    "price_label": "SCALP YES \u2014 costs 98\u00a2, target 95\u00a2 (pays 1.0x if it settles)",
    "price_yes": "YES 98\u00a2 / 98\u00a2",
    "price_no": "NO 2\u00a2 / 2\u00a2",
-   "result": null,
-   "correct": null,
+   "result": "yes",
+   "correct": true,
    "ts": 1796567773.3292499,
    "entry_price": 0.98,
    "is_scalp": true,
@@ -2720,7 +2665,7 @@
    "price_label": "UP \u2014 YES costs 95\u00a2",
    "price_yes": "YES 95\u00a2 / 95\u00a2",
    "price_no": "NO 5\u00a2 / 5\u00a2",
-   "result": null,
+   "result": "yes",
    "correct": null,
    "ts": 1796567773.1598396,
    "entry_price": 0.949,
@@ -2740,8 +2685,8 @@
    "price_label": "SCALP YES \u2014 costs 95\u00a2, target 95\u00a2 (pays 1.1x if it settles)",
    "price_yes": "YES 95\u00a2 / 95\u00a2",
    "price_no": "NO 5\u00a2 / 5\u00a2",
-   "result": null,
-   "correct": null,
+   "result": "yes",
+   "correct": true,
    "ts": 1796567773.1598396,
    "entry_price": 0.949,
    "is_scalp": true,
@@ -2760,7 +2705,7 @@
    "price_label": "UP \u2014 YES costs 98\u00a2",
    "price_yes": "YES 98\u00a2 / 98\u00a2",
    "price_no": "NO 2\u00a2 / 2\u00a2",
-   "result": null,
+   "result": "yes",
    "correct": null,
    "ts": 1796567773.0020804,
    "entry_price": 0.983,
@@ -2780,8 +2725,8 @@
    "price_label": "SCALP YES \u2014 costs 98\u00a2, target 95\u00a2 (pays 1.0x if it settles)",
    "price_yes": "YES 98\u00a2 / 98\u00a2",
    "price_no": "NO 2\u00a2 / 2\u00a2",
-   "result": null,
-   "correct": null,
+   "result": "yes",
+   "correct": true,
    "ts": 1796567773.0020804,
    "entry_price": 0.983,
    "is_scalp": true,
@@ -2800,7 +2745,7 @@
    "price_label": "UP \u2014 YES costs 97\u00a2",
    "price_yes": "YES 97\u00a2 / 97\u00a2",
    "price_no": "NO 3\u00a2 / 3\u00a2",
-   "result": null,
+   "result": "yes",
    "correct": null,
    "ts": 1796567772.8331242,
    "entry_price": 0.974,
@@ -2820,8 +2765,8 @@
    "price_label": "SCALP YES \u2014 costs 97\u00a2, target 95\u00a2 (pays 1.0x if it settles)",
    "price_yes": "YES 97\u00a2 / 97\u00a2",
    "price_no": "NO 3\u00a2 / 3\u00a2",
-   "result": null,
-   "correct": null,
+   "result": "yes",
+   "correct": true,
    "ts": 1796567772.8331242,
    "entry_price": 0.974,
    "is_scalp": true,
